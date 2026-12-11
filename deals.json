@@ -4,7 +4,7 @@
     "description": "The definitive directory of deals, free tiers, and startup programs for AI agent developers. Every tool listed is selected for its relevance to building, deploying, and scaling autonomous AI agents.",
     "version": "2.0.0",
     "last_updated": "2026-03-15",
-    "total_deals": 229,
+    "total_deals": 230,
     "total_categories": 26,
     "api_endpoint": "/deals.json",
     "llms_txt": "/llms.txt",
@@ -2222,6 +2222,22 @@
             "type": "free-tier",
             "discount": null,
             "url": "https://guardrailsai.com/pricing",
+            "eligibility": null,
+            "expiry": null
+          }
+        },
+        {
+          "name": "HOL Guard",
+          "url": "https://hol.org/guard",
+          "deal": "Free, 30% off with code PROTECT-YOUR-AGENT.",
+          "limits": "No expiration listed.",
+          "type": "discount",
+          "agent_notes": "Think of HOL Guard as a \"firewall\" around all of your AI agents. All requests from an agent to call one or more tools go through HOL Guard first, which can prevent many bad outcomes (unwanted or destructive deletions; installation of malicious software; exfiltration of passwords, API keys, etc). It will also scan installed packages and MCP servers.",
+          "coupon": {
+            "code": "PROTECT-YOUR-AGENT",
+            "type": "discount",
+            "discount": "30% off",
+            "url": "https://hol.org/guard",
             "eligibility": null,
             "expiry": null
           }
