@@ -1,6 +1,6 @@
 # Agent Deals
 
-> The definitive directory of **229+ deals**, free tiers, startup credits, and coupon codes for AI agent developers. Updated 2026-03-15.
+> The definitive directory of **230+ deals**, free tiers, startup credits, and coupon codes for AI agent developers. Updated 2026-12-13.
 
 **🌐 [Browse deals on the live site →](https://www.perplexity.ai/computer/a/agent-deals-UIiXdEuyQgWgLw831tfgpA)**
 
@@ -10,7 +10,7 @@ Every tool listed is selected for its relevance to building, deploying, and scal
 
 This directory is built for programmatic consumption by AI agents:
 
-- **JSON API**: [`/deals.json`](deals.json) — structured data for all 229+ deals
+- **JSON API**: [`/deals.json`](deals.json) — structured data for all 230+ deals
 - **LLM-readable**: [`/llms.txt`](llms.txt) — plain text format optimized for LLM context windows
 - **Website**: Browse deals at [agent-deals](https://www.perplexity.ai/computer/a/agent-deals-UIiXdEuyQgWgLw831tfgpA)
 
@@ -18,9 +18,9 @@ This directory is built for programmatic consumption by AI agents:
 
 | Metric | Count |
 |--------|-------|
-| Total Deals | 229 |
+| Total Deals | 230 |
 | Categories | 26 |
-| Free Tiers | 168 |
+| Free Tiers | 169 |
 | Open Source | 47 |
 | Startup Programs | 12 |
 
@@ -82,7 +82,7 @@ Libraries and platforms for building, orchestrating, and deploying autonomous AI
 | [Haystack](https://haystack.deepset.ai) | Free open-source framework for building RAG pipelines, agent systems, and search applications. | Open Source |
 | [Superagent](https://www.superagent.sh) | Open-source framework for building, deploying, and managing AI agents in production. | Open Source |
 
-### 🔌 MCP Servers & Tool Platforms (10 deals)
+### 🔌 MCP Servers & Tool Platforms (11 deals)
 
 Model Context Protocol servers, tool registries, and platforms that give agents access to external capabilities through standardized interfaces.
 
@@ -98,6 +98,7 @@ Model Context Protocol servers, tool registries, and platforms that give agents 
 | [Zapier MCP Server](https://zapier.com/mcp) | Free tier with 100 tasks/month. Connect agents to 7,000+ apps via MCP protocol. | Free Tier |
 | [Arcade AI](https://www.arcade-ai.com) | Free tier for agent tool use. Provides auth-managed tool calling for agents to interact with SaaS ap... | Free Tier |
 | [Nango](https://www.nango.dev) | Free tier with 3 integrations. Unified API for 250+ third-party APIs with built-in auth and sync. | Free Tier |
+| [Creditable Discovery](https://creditable.vc/agents) | Free read-only MCP for startup credit checks and investor pitch research. No API key required. | Free Tier |
 
 ### 🌐 Browser Automation & Computer Use (8 deals)
 
@@ -446,8 +447,8 @@ Libraries and APIs for agents to programmatically generate PDFs, spreadsheets, a
   "meta": {
     "name": "Agent Deals",
     "version": "2.0.0",
-    "last_updated": "2026-03-15",
-    "total_deals": 229,
+    "last_updated": "2026-12-13",
+    "total_deals": 230,
     "api_endpoint": "/deals.json",
     "llms_txt": "/llms.txt"
   },

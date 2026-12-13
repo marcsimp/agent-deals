@@ -3,8 +3,8 @@
     "name": "Agent Deals",
     "description": "The definitive directory of deals, free tiers, and startup programs for AI agent developers. Every tool listed is selected for its relevance to building, deploying, and scaling autonomous AI agents.",
     "version": "2.0.0",
-    "last_updated": "2026-03-15",
-    "total_deals": 229,
+    "last_updated": "2026-12-13",
+    "total_deals": 230,
     "total_categories": 26,
     "api_endpoint": "/deals.json",
     "llms_txt": "/llms.txt",
@@ -863,6 +863,22 @@
             "discount": "Free plan with 3 integrations",
             "url": "https://www.nango.dev",
             "eligibility": "All developers",
+            "expiry": null
+          }
+        },
+        {
+          "name": "Creditable Discovery",
+          "url": "https://creditable.vc/agents",
+          "deal": "Free read-only MCP for startup credit checks and investor pitch research. No API key required.",
+          "limits": "3 public tools. Rate limit of 120 requests per minute per connection address per server instance. No submissions or redemptions.",
+          "type": "free-tier",
+          "agent_notes": "Use https://creditable.vc/mcp/discovery to shortlist programs. Ask the founder to confirm any affiliation and check the provider's current instructions.",
+          "coupon": {
+            "code": null,
+            "type": "free-tier",
+            "discount": "Free public lookup",
+            "url": "https://creditable.vc/agents",
+            "eligibility": "Open to all developers",
             "expiry": null
           }
         }
