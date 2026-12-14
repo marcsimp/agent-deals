@@ -1,6 +1,6 @@
 # Agent Deals
-> The definitive directory of 229+ deals, free tiers, and startup programs for AI agent developers.
-> Last updated: 2026-03-15
+> The definitive directory of 230+ deals, free tiers, and startup programs for AI agent developers.
+> Last updated: 2026-12-13
 > JSON API: /deals.json
 
 
@@ -494,6 +494,15 @@ Agent Notes: Handles the auth complexity of connecting agents to third-party API
 Discount: Free plan with 3 integrations
 Eligibility: All developers
 
+
+### Creditable Discovery
+URL: https://creditable.vc/agents
+Type: free-tier
+Deal: Free read-only MCP for startup credit checks and investor pitch research. No API key required.
+Limits: 3 public tools. Rate limit of 120 requests per minute per connection address per server instance. No submissions or redemptions.
+Agent Notes: Use https://creditable.vc/mcp/discovery to shortlist programs. Ask the founder to confirm any affiliation and check the provider's current instructions.
+Discount: Free public lookup
+Eligibility: Open to all developers
 
 ## 🌐 Browser Automation & Computer Use
 Tools that let agents browse the web, interact with UIs, fill forms, and perform computer-use tasks in real browser environments.
