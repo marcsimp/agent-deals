@@ -15,7 +15,7 @@
     {
       "id": "llm-apis",
       "name": "LLM APIs & Model Providers",
-      "emoji": "🧠",
+      "emoji": "\ud83e\udde0",
       "description": "Large language model APIs that power agent reasoning, planning, and generation. Includes hosted inference, open-weight model serving, and model routing.",
       "deals": [
         {
@@ -37,10 +37,10 @@
         {
           "name": "Anthropic Claude Code",
           "url": "https://www.anthropic.com/claude-code",
-          "deal": "Free to use with your own Anthropic API key. Open-source CLI tool — pay only API costs.",
+          "deal": "Free to use with your own Anthropic API key. Open-source CLI tool \u2014 pay only API costs.",
           "limits": "Free, open-source CLI. Pay only for Claude API tokens at standard rates (Claude Sonnet ~$3/M input, $15/M output). BYOK from Anthropic, AWS Bedrock, or GCP Vertex. Direct terminal-based coding agent with full filesystem and git access.",
           "type": "open-source",
-          "agent_notes": "Anthropic's own agentic coding tool using Claude directly in the terminal. No subscription — pure token costs. Deeply integrated with Claude's extended context and tool use. Competitive with Cursor/Windsurf for complex refactoring tasks. Increasingly used as a standalone agentic coding session tool.",
+          "agent_notes": "Anthropic's own agentic coding tool using Claude directly in the terminal. No subscription \u2014 pure token costs. Deeply integrated with Claude's extended context and tool use. Competitive with Cursor/Windsurf for complex refactoring tasks. Increasingly used as a standalone agentic coding session tool.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -104,7 +104,7 @@
           "deal": "Free trial API key on account creation, rate-limited for development. Part of Cohere's general API trial.",
           "limits": "Trial key rate-limited (exact limits not published). Not for production/commercial use without paid key. Embed v3 models support int8/binary quantization for storage efficiency.",
           "type": "free-tier",
-          "agent_notes": "Cohere Embed v3 supports int8 and binary quantization, reducing storage and search costs by up to 4x without significant accuracy loss. Multilingual Embed v3 covers 100+ languages — critical for global agent deployments. Includes a Rerank API for improving RAG retrieval precision.",
+          "agent_notes": "Cohere Embed v3 supports int8 and binary quantization, reducing storage and search costs by up to 4x without significant accuracy loss. Multilingual Embed v3 covers 100+ languages \u2014 critical for global agent deployments. Includes a Rerank API for improving RAG retrieval precision.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -117,10 +117,10 @@
         {
           "name": "DeepSeek API",
           "url": "https://platform.deepseek.com/",
-          "deal": "5 million free tokens for new users with no credit card required. Then pay-as-you-go at $0.028/M input tokens (cache hit) or $0.28/M (cache miss), $0.42/M output — up to 95% cheaper than GPT-4o.",
+          "deal": "5 million free tokens for new users with no credit card required. Then pay-as-you-go at $0.028/M input tokens (cache hit) or $0.28/M (cache miss), $0.42/M output \u2014 up to 95% cheaper than GPT-4o.",
           "limits": "5M free tokens on signup (covers both deepseek-chat and deepseek-reasoner). Automatic context caching. 128K context window.",
           "type": "free-tier",
-          "agent_notes": "DeepSeek V3.2 and R1 offer frontier-level reasoning at a fraction of the cost of GPT-4o or Claude Sonnet. Context caching is automatic and saves 90% on repeated prompts — crucial for long-running agent loops with stable system prompts. Also open-source for self-hosting.",
+          "agent_notes": "DeepSeek V3.2 and R1 offer frontier-level reasoning at a fraction of the cost of GPT-4o or Claude Sonnet. Context caching is automatic and saves 90% on repeated prompts \u2014 crucial for long-running agent loops with stable system prompts. Also open-source for self-hosting.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -150,7 +150,7 @@
           "name": "Google A2A Protocol",
           "url": "https://github.com/google-a2a/A2A",
           "deal": "Fully open-source protocol (Apache 2.0 license). Free to implement, no API costs. Donated to the Linux Foundation after launch by Google Cloud in April 2025.",
-          "limits": "Protocol spec is free. Implementation costs depend on your agent infrastructure. Built on HTTP, SSE, JSON-RPC—no proprietary dependencies.",
+          "limits": "Protocol spec is free. Implementation costs depend on your agent infrastructure. Built on HTTP, SSE, JSON-RPC\u2014no proprietary dependencies.",
           "type": "open-source",
           "agent_notes": "A2A (Agent2Agent) is the emerging industry standard for agent-to-agent communication. Enables agents from different vendors/frameworks to discover each other via 'Agent Cards' (JSON capability manifests), delegate tasks, share context, and coordinate across enterprise systems. Over 50 technology partners including LangChain, Salesforce, SAP, Workday. Complements MCP (Anthropic's tool protocol).",
           "coupon": {
@@ -174,7 +174,7 @@
             "type": "free-tier",
             "discount": null,
             "url": "https://github.com/google/adk-python",
-            "eligibility": "All users — open source",
+            "eligibility": "All users \u2014 open source",
             "expiry": null
           }
         },
@@ -248,7 +248,7 @@
           "deal": "Open-source proxy (MIT license): completely free to self-host. Enterprise Basic: $250/month (Prometheus metrics, guardrails, SSO, audit logs). Enterprise Premium: $30,000/year (priority support, dedicated account management).",
           "limits": "OSS: no software limits, you pay only infrastructure costs. Enterprise Basic: $250/month, self-hosted. Enterprise Premium: $2,500/month equivalent, self-hosted.",
           "type": "open-source",
-          "agent_notes": "The most popular open-source LLM gateway — provides unified API for 100+ providers, virtual key management, per-key/per-user budgets (essential for multi-agent cost control), rate limiting, and fallback routing. Used by Netflix, Lemonade, and major AI teams. The free OSS version is fully production-capable; the $250/month Enterprise Basic adds guardrails and SSO for compliance-focused deployments.",
+          "agent_notes": "The most popular open-source LLM gateway \u2014 provides unified API for 100+ providers, virtual key management, per-key/per-user budgets (essential for multi-agent cost control), rate limiting, and fallback routing. Used by Netflix, Lemonade, and major AI teams. The free OSS version is fully production-capable; the $250/month Enterprise Basic adds guardrails and SSO for compliance-focused deployments.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -261,8 +261,8 @@
         {
           "name": "Martian Router",
           "url": "https://withmartian.com",
-          "deal": "Usage-based pricing billed at model rates — no additional routing fee on top of model costs. Custom Router product available for enterprise (contact sales, billed annually). No free tier listed publicly.",
-          "limits": "Usage-based only — pay for model API calls. Custom Router (enterprise): annual contract, contact sales.",
+          "deal": "Usage-based pricing billed at model rates \u2014 no additional routing fee on top of model costs. Custom Router product available for enterprise (contact sales, billed annually). No free tier listed publicly.",
+          "limits": "Usage-based only \u2014 pay for model API calls. Custom Router (enterprise): annual contract, contact sales.",
           "type": "startup-credits",
           "agent_notes": "Claims to be the first LLM router and demonstrated outperforming GPT-4 on OpenAI's own benchmarks at lower cost. Sophisticated ML-based routing that dynamically selects the optimal model for each query. The lack of a free tier and opaque pricing make it harder to evaluate than Not Diamond, but the ML approach is reportedly the most sophisticated available.",
           "coupon": {
@@ -312,7 +312,7 @@
           "deal": "Free tier: 10,000 routing recommendations/month, 3 free custom routers, 10 free prompt optimizations/month. No credit card required.",
           "limits": "Free: 10k routing recommendations/month, 3 custom routers, 10 prompt optimizations/month. Paid: $10/10k additional recommendations, $20/additional prompt optimization. Custom enterprise plan for agent optimization and VPC deployments.",
           "type": "free-tier",
-          "agent_notes": "ML-based intelligent routing that predicts which model performs best for each specific query — maximizing accuracy while minimizing cost. Unlike rule-based routing (Portkey), Not Diamond uses benchmark-driven + LLM classifier routing trained on performance data. For agents with diverse subtasks, routing each subtask to the optimal model can reduce costs 30-50% without quality loss.",
+          "agent_notes": "ML-based intelligent routing that predicts which model performs best for each specific query \u2014 maximizing accuracy while minimizing cost. Unlike rule-based routing (Portkey), Not Diamond uses benchmark-driven + LLM classifier routing trained on performance data. For agents with diverse subtasks, routing each subtask to the optimal model can reduce costs 30-50% without quality loss.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -334,7 +334,7 @@
             "type": "free-tier",
             "discount": null,
             "url": "https://github.com/openai/openai-agents-python",
-            "eligibility": "All users — open source",
+            "eligibility": "All users \u2014 open source",
             "expiry": null
           }
         },
@@ -357,10 +357,10 @@
         {
           "name": "OpenAI Embeddings (text-embedding-3)",
           "url": "https://platform.openai.com/docs/guides/embeddings",
-          "deal": "Part of OpenAI API — no dedicated free tier for embeddings. Trial credits ($5) apply. Startup program credits apply. Very low cost: text-embedding-3-small at $0.02/M tokens.",
+          "deal": "Part of OpenAI API \u2014 no dedicated free tier for embeddings. Trial credits ($5) apply. Startup program credits apply. Very low cost: text-embedding-3-small at $0.02/M tokens.",
           "limits": "No dedicated embedding free tier. Trial credits: ~$5 on new account. Pricing: text-embedding-3-small: $0.02/M tokens; text-embedding-3-large: $0.13/M tokens.",
           "type": "free-tier",
-          "agent_notes": "text-embedding-3-small offers exceptional cost-efficiency at $0.02/M tokens with matryoshka embedding support — dimensions can be reduced post-generation without re-embedding, reducing vector DB storage costs for large agent knowledge bases.",
+          "agent_notes": "text-embedding-3-small offers exceptional cost-efficiency at $0.02/M tokens with matryoshka embedding support \u2014 dimensions can be reduced post-generation without re-embedding, reducing vector DB storage costs for large agent knowledge bases.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -373,8 +373,8 @@
         {
           "name": "OpenRouter",
           "url": "https://openrouter.ai/",
-          "deal": "Free model access via models with ':free' suffix (e.g., deepseek-r1:free, llama-3.3-70b:free). 20 free requests/minute with no payment. 50 free model requests/day with no credits purchased; 1,000/day after purchasing ≥$10 in credits.",
-          "limits": "Free tier: 20 RPM, 50 :free model requests/day (no credits purchased) or 1,000/day (≥$10 purchased). No credit card needed for free models.",
+          "deal": "Free model access via models with ':free' suffix (e.g., deepseek-r1:free, llama-3.3-70b:free). 20 free requests/minute with no payment. 50 free model requests/day with no credits purchased; 1,000/day after purchasing \u2265$10 in credits.",
+          "limits": "Free tier: 20 RPM, 50 :free model requests/day (no credits purchased) or 1,000/day (\u2265$10 purchased). No credit card needed for free models.",
           "type": "free-tier",
           "agent_notes": "OpenRouter provides a unified API for 300+ models from OpenAI, Anthropic, Meta, DeepSeek, and others. Critical for building model-agnostic agents with automatic fallback between providers. Free models include capable options like Llama 3.3 70B, DeepSeek R1, and Qwen.",
           "coupon": {
@@ -405,7 +405,7 @@
         {
           "name": "Replicate",
           "url": "https://replicate.com",
-          "deal": "Pay-per-prediction with no minimum spend. New users get a limited free trial. Runs scale to zero when idle—no charges for downtime.",
+          "deal": "Pay-per-prediction with no minimum spend. New users get a limited free trial. Runs scale to zero when idle\u2014no charges for downtime.",
           "limits": "No persistent free tier; pay-as-you-go only. CPU: $0.0001/sec; T4 GPU: $0.000225/sec; A100 80GB: $0.0014/sec. Free predictions for new users on signup.",
           "type": "free-tier",
           "agent_notes": "Provides a one-line API to run thousands of open-source ML models (image gen, LLMs, audio, vision). Agents can call models like Llama, SDXL, Whisper via REST without managing any GPU infra. Cog framework lets agents deploy custom fine-tuned models in minutes.",
@@ -503,7 +503,7 @@
     {
       "id": "agent-frameworks",
       "name": "Agent Frameworks & Orchestration",
-      "emoji": "🤖",
+      "emoji": "\ud83e\udd16",
       "description": "Libraries and platforms for building, orchestrating, and deploying autonomous AI agents. From low-level SDKs to full no-code agent builders.",
       "deals": [
         {
@@ -518,7 +518,7 @@
             "type": "free-tier",
             "discount": null,
             "url": "https://github.com/microsoft/autogen",
-            "eligibility": "All users — open source (MIT)",
+            "eligibility": "All users \u2014 open source (MIT)",
             "expiry": null
           }
         },
@@ -528,7 +528,7 @@
           "deal": "Open-source framework free with unlimited self-hosted executions. Free cloud tier with 50 executions/month.",
           "limits": "Open Source: unlimited on own infra; Free cloud: 50 executions/month, 1 crew, 1 seat; Basic ($99/month): 100 executions, 2 crews, 5 seats; Standard ($6,000/year): 1,000 executions, 5 crews; Pro ($12,000/year): 2,000 executions, 10 crews; Enterprise ($60,000/year): 10,000 executions",
           "type": "free-tier",
-          "agent_notes": "Multi-agent role-based framework where agents are assigned specific roles and collaborate as 'crews'. Visual drag-and-drop Studio for non-developers. Strong for enterprise multi-step automation. Open-source core is production-ready and free — cloud plans add dashboards, hosting, and SLAs.",
+          "agent_notes": "Multi-agent role-based framework where agents are assigned specific roles and collaborate as 'crews'. Visual drag-and-drop Studio for non-developers. Strong for enterprise multi-step automation. Open-source core is production-ready and free \u2014 cloud plans add dashboards, hosting, and SLAs.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -592,7 +592,7 @@
           "deal": "Free plan available with limited usage. Pro plans from $25-99/month credit-based.",
           "limits": "Free: limited usage, basic templates; Pro ($25-99/month): more credits, advanced integrations, team access. Credit-based model. AI workflow agent for customer support, sales, email automation, meeting scheduling. Connects to email, Slack, Salesforce, HubSpot, etc.",
           "type": "free-tier",
-          "agent_notes": "No-code AI agent platform for business workflows — customer support triage, email drafting, lead qualification, meeting scheduling. Vertical agent approach pre-packaging common business automation patterns. Competes with Zapier AI but with more autonomous decision-making capabilities.",
+          "agent_notes": "No-code AI agent platform for business workflows \u2014 customer support triage, email drafting, lead qualification, meeting scheduling. Vertical agent approach pre-packaging common business automation patterns. Competes with Zapier AI but with more autonomous decision-making capabilities.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -614,7 +614,7 @@
             "type": "free-tier",
             "discount": null,
             "url": "https://github.com/pydantic/pydantic-ai",
-            "eligibility": "All users — open source (MIT)",
+            "eligibility": "All users \u2014 open source (MIT)",
             "expiry": null
           }
         },
@@ -624,7 +624,7 @@
           "deal": "Free plan: build custom agents, workflow runtime included at no charge (no usage-based fees for running workflows). Credits reset monthly. Pro and Business allow purchasing extra credits.",
           "limits": "Free: limited agent-building credits/month (resets monthly). Pro: $25/month, more credits + purchase add-ons. Business: $50/month. Enterprise: custom. Workflow runtime is free on all plans.",
           "type": "free-tier",
-          "agent_notes": "Comprehensive LLM application builder with workflow orchestration, prompt versioning, evaluation, and deployment in one platform. The free runtime (no usage fees for running agents) is highly differentiated — most competitors charge per run. Strong UI for non-technical collaborators to review agent outputs alongside engineers. Good for teams building production agents that need versioning, testing, and deployment workflows.",
+          "agent_notes": "Comprehensive LLM application builder with workflow orchestration, prompt versioning, evaluation, and deployment in one platform. The free runtime (no usage fees for running agents) is highly differentiated \u2014 most competitors charge per run. Strong UI for non-technical collaborators to review agent outputs alongside engineers. Good for teams building production agents that need versioning, testing, and deployment workflows.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -703,7 +703,7 @@
     {
       "id": "mcp-tools",
       "name": "MCP Servers & Tool Platforms",
-      "emoji": "🔌",
+      "emoji": "\ud83d\udd0c",
       "description": "Model Context Protocol servers, tool registries, and platforms that give agents access to external capabilities through standardized interfaces.",
       "deals": [
         {
@@ -728,7 +728,7 @@
           "deal": "Free tier with 20,000 tool calls per month, no credit card required",
           "limits": "20K tool calls/month on free plan; 200K/month on $29/month plan; 2M/month on $229/month plan. 250+ platform integrations (GitHub, Slack, Gmail, Notion, Jira, Salesforce, HubSpot, etc.)",
           "type": "free-tier",
-          "agent_notes": "One of the most critical MCP tools for agents — provides a single MCP server that exposes 250+ app integrations as tool calls. Eliminates the need to build and maintain individual API connectors for each SaaS tool. Designed specifically for AI agent tool use with structured function calling.",
+          "agent_notes": "One of the most critical MCP tools for agents \u2014 provides a single MCP server that exposes 250+ app integrations as tool calls. Eliminates the need to build and maintain individual API connectors for each SaaS tool. Designed specifically for AI agent tool use with structured function calling.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -744,7 +744,7 @@
           "deal": "Free plan available. Generates SDKs, API docs, and MCP servers from OpenAPI/Fern specs.",
           "limits": "Free tier available (contact for specifics). Paid plans from $99/month per SDK. Supports TypeScript, Python, Go, Java, Ruby, C#. WebSocket and gRPC support (unlike Stainless). On-premise deployment option. Alternative to Stainless for SDK and MCP server generation.",
           "type": "free-tier",
-          "agent_notes": "Alternative SDK generator to Stainless with MCP server generation. Broader protocol support including WebSockets and gRPC — useful for real-time agent communication. CLI-driven workflow vs. Stainless's dashboard approach. Relevant as the MCP ecosystem demands more tools that expose APIs as agent-callable servers.",
+          "agent_notes": "Alternative SDK generator to Stainless with MCP server generation. Broader protocol support including WebSockets and gRPC \u2014 useful for real-time agent communication. CLI-driven workflow vs. Stainless's dashboard approach. Relevant as the MCP ecosystem demands more tools that expose APIs as agent-callable servers.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -840,7 +840,7 @@
           "deal": "Free tier for agent tool use. Provides auth-managed tool calling for agents to interact with SaaS apps.",
           "limits": "Free tier available with usage limits.",
           "type": "free-tier",
-          "agent_notes": "Solves the hard problem of authenticated tool use — agents can call tools that require user auth (Gmail, Slack, etc.) with proper OAuth handling.",
+          "agent_notes": "Solves the hard problem of authenticated tool use \u2014 agents can call tools that require user auth (Gmail, Slack, etc.) with proper OAuth handling.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -871,7 +871,7 @@
     {
       "id": "browser-automation",
       "name": "Browser Automation & Computer Use",
-      "emoji": "🌐",
+      "emoji": "\ud83c\udf10",
       "description": "Tools that let agents browse the web, interact with UIs, fill forms, and perform computer-use tasks in real browser environments.",
       "deals": [
         {
@@ -896,7 +896,7 @@
           "deal": "Free plan with 1 browser hour included, 1 concurrent browser, 1,000 Fetch calls, 7-day data retention. No credit card required.",
           "limits": "Free: 1 browser hour, 1 concurrent browser, 15 min max session, 1K Fetch calls, 7-day retention; Developer ($20/month): 100 hours, 25 concurrent browsers, 6h sessions, proxies; Startup ($99/month): 500 hours, 100 concurrent, captcha solving, stealth mode",
           "type": "free-tier",
-          "agent_notes": "Cloud browser infrastructure purpose-built for AI agents. Provides headless Chrome at scale with built-in stealth mode, CAPTCHA solving, session recording, and Playwright/Puppeteer/Selenium compatibility. The foundation layer for web-browsing agents — agents connect once and get managed browser fleets.",
+          "agent_notes": "Cloud browser infrastructure purpose-built for AI agents. Provides headless Chrome at scale with built-in stealth mode, CAPTCHA solving, session recording, and Playwright/Puppeteer/Selenium compatibility. The foundation layer for web-browsing agents \u2014 agents connect once and get managed browser fleets.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -918,7 +918,7 @@
             "type": "free-tier",
             "discount": null,
             "url": "https://github.com/microsoft/playwright-mcp",
-            "eligibility": "All users — open source (MIT)",
+            "eligibility": "All users \u2014 open source (MIT)",
             "expiry": null
           }
         },
@@ -928,7 +928,7 @@
           "deal": "Free plan with 1,000 credits. Open-source self-hosted option also available. No credit card required.",
           "limits": "Free: 1,000 credits, core AI browser automation, CAPTCHA solving, basic support; Hobby ($29/month): 5,000 credits, webhooks, priority support; Pro ($149/month): 25,000 credits, team workspaces, 2FA credential management; Enterprise: unlimited, self-hosted, HIPAA/SOC2",
           "type": "free-tier",
-          "agent_notes": "AI agent for browser automation using computer vision — works on websites never seen before without pre-written scripts. Self-healing workflows adapt when sites change. Native 2FA, CAPTCHA, and proxy support. Usage-based at ~$0.10/step makes it cost-predictable for production agents.",
+          "agent_notes": "AI agent for browser automation using computer vision \u2014 works on websites never seen before without pre-written scripts. Self-healing workflows adapt when sites change. Native 2FA, CAPTCHA, and proxy support. Usage-based at ~$0.10/step makes it cost-predictable for production agents.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -950,7 +950,7 @@
             "type": "free-tier",
             "discount": null,
             "url": "https://github.com/browserbase/stagehand",
-            "eligibility": "All users — open source",
+            "eligibility": "All users \u2014 open source",
             "expiry": null
           }
         },
@@ -1007,7 +1007,7 @@
     {
       "id": "code-sandboxes",
       "name": "Code Execution & Sandboxes",
-      "emoji": "📦",
+      "emoji": "\ud83d\udce6",
       "description": "Secure sandboxed environments where agents can write, execute, and test code safely. Essential for code-generating and data-processing agents.",
       "deals": [
         {
@@ -1016,7 +1016,7 @@
           "deal": "Free Build plan: 40 hours/month VM credits, 5 members, unlimited sandboxes, CodeSandbox SDK lite (10 concurrent VMs). No credit card required.",
           "limits": "Build (free): 40 VM credit hours/month, 5 members, 10 concurrent VM sandboxes, 1,000 SDK requests/hour, 4 vCPU/8GB RAM VMs; Scale ($170+/month): 160 hours, 250 concurrent VMs, 10,000 requests/hour; Enterprise: custom, up to 64 vCPU/128GB RAM. Education/OSS discounts available.",
           "type": "free-tier",
-          "agent_notes": "Programmatic VM sandbox creation via SDK — agents can spin up isolated environments on demand. 1,000 concurrent VMs supports large-scale parallel agent workloads. Instant previews for web apps make it ideal for coding agents that build and test frontend code.",
+          "agent_notes": "Programmatic VM sandbox creation via SDK \u2014 agents can spin up isolated environments on demand. 1,000 concurrent VMs supports large-scale parallel agent workloads. Instant previews for web apps make it ideal for coding agents that build and test frontend code.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1095,32 +1095,32 @@
     {
       "id": "coding-tools",
       "name": "AI Coding Assistants",
-      "emoji": "💻",
+      "emoji": "\ud83d\udcbb",
       "description": "AI-powered coding tools, IDE extensions, and terminal assistants that help agents and developers write, review, and debug code.",
       "deals": [
         {
           "name": "Aider",
           "url": "https://aider.chat",
           "deal": "Completely free and open-source CLI tool. You only pay for the LLM API you connect (BYOK).",
-          "limits": "Free and open-source (Apache 2.0). No subscription. Pay only LLM API costs. Supports 100+ programming languages, Claude 3.7 Sonnet, DeepSeek R1/V3, GPT-4o, o1/o3-mini, local models. Auto Git commits, automated linting/testing. No per-request overhead — very token-efficient.",
+          "limits": "Free and open-source (Apache 2.0). No subscription. Pay only LLM API costs. Supports 100+ programming languages, Claude 3.7 Sonnet, DeepSeek R1/V3, GPT-4o, o1/o3-mini, local models. Auto Git commits, automated linting/testing. No per-request overhead \u2014 very token-efficient.",
           "type": "open-source",
-          "agent_notes": "Terminal-based AI pair programmer with tree-sitter codebase mapping that lets agents understand entire repositories. Extremely token-efficient compared to agentic IDE tools — hours of coding for a few dollars. Ideal for CI/CD pipelines and automated code modification workflows.",
+          "agent_notes": "Terminal-based AI pair programmer with tree-sitter codebase mapping that lets agents understand entire repositories. Extremely token-efficient compared to agentic IDE tools \u2014 hours of coding for a few dollars. Ideal for CI/CD pipelines and automated code modification workflows.",
           "coupon": {
             "code": null,
             "type": "free-tier",
             "discount": null,
             "url": "https://github.com/Aider-AI/aider",
-            "eligibility": "All users — open source",
+            "eligibility": "All users \u2014 open source",
             "expiry": null
           }
         },
         {
           "name": "Cline",
           "url": "https://cline.bot",
-          "deal": "Completely free and open-source VS Code extension. You only pay for LLM API inference — no subscription, no markup.",
+          "deal": "Completely free and open-source VS Code extension. You only pay for LLM API inference \u2014 no subscription, no markup.",
           "limits": "Free open-source VS Code extension (5M+ users). Pay only for API inference at cost with BYOK (OpenAI, Anthropic, Google, Bedrock, OpenRouter, etc.). Open Source Teams: free through Q1 2026, then $20/user/month with first 10 seats always free. Enterprise: custom with SSO, audit logs, VPC.",
           "type": "open-source",
-          "agent_notes": "Open-source agentic coding assistant with Plan/Act modes, MCP marketplace integration, and terminal-first workflows. No vendor lock-in — switch models anytime. MCP marketplace gives agents access to hundreds of external tools directly within the IDE. Industry favorite for cost-conscious developers.",
+          "agent_notes": "Open-source agentic coding assistant with Plan/Act modes, MCP marketplace integration, and terminal-first workflows. No vendor lock-in \u2014 switch models anytime. MCP marketplace gives agents access to hundreds of external tools directly within the IDE. Industry favorite for cost-conscious developers.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1136,7 +1136,7 @@
           "deal": "Open-source IDE extension free for individuals (Solo plan). Bring your own API keys with no markup.",
           "limits": "Solo (free): BYOK, create/run AI agents, MCP integrations, public agents; Starter: $3/million tokens pay-as-you-go via Continue credits; Team ($20/seat/month, $10 in credits/seat): private agents, RBAC, GitHub/Gmail SSO; Company: custom SSO, BYOK, SLA",
           "type": "open-source",
-          "agent_notes": "Open-source AI coding assistant for VS Code and JetBrains. MCP tool integration, Slack/Sentry/Snyk connectors. Quality control for software factories — AI checks on every pull request. Standards enforcement via AI agents at the CI/CD level. Fully open and model-agnostic.",
+          "agent_notes": "Open-source AI coding assistant for VS Code and JetBrains. MCP tool integration, Slack/Sentry/Snyk connectors. Quality control for software factories \u2014 AI checks on every pull request. Standards enforcement via AI agents at the CI/CD level. Fully open and model-agnostic.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1199,7 +1199,7 @@
     {
       "id": "search-apis",
       "name": "Search & Web Data APIs",
-      "emoji": "🔍",
+      "emoji": "\ud83d\udd0d",
       "description": "APIs that let agents search the web, retrieve real-time information, and access structured web data for grounding and research.",
       "deals": [
         {
@@ -1224,7 +1224,7 @@
           "deal": "1,000 free API requests/month. Startup and Education Grant: $1,000 in free credits for qualifying projects.",
           "limits": "Free tier: 1,000 requests/month. Rate limit: 5 requests/second. Startup/Education Grant: $1,000 in credits (one-time) for startups or educational projects.",
           "type": "free-tier",
-          "agent_notes": "Exa uses embedding-based semantic search rather than keyword matching, making it ideal for agent workflows that need conceptually similar results. FindSimilar endpoint discovers content similar to a given URL — unique capability for research agents. Returns full text content, not just snippets.",
+          "agent_notes": "Exa uses embedding-based semantic search rather than keyword matching, making it ideal for agent workflows that need conceptually similar results. FindSimilar endpoint discovers content similar to a given URL \u2014 unique capability for research agents. Returns full text content, not just snippets.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1240,7 +1240,7 @@
           "deal": "Free plan with 250 searches/month. Access to Google, Bing, Baidu, Yandex, and 80+ search engines.",
           "limits": "Free: 250 searches/month, 50/hour throughput. Paid plans start at $75/month for 5,000 searches. Includes U.S. Legal Shield and ZeroTrace Mode on all plans.",
           "type": "free-tier",
-          "agent_notes": "SerpAPI provides structured data from 80+ search engines, including Google Scholar, Google Maps, and Google Jobs — valuable for specialized research agents. U.S. Legal Shield provides compliance assurance for production scraping agents.",
+          "agent_notes": "SerpAPI provides structured data from 80+ search engines, including Google Scholar, Google Maps, and Google Jobs \u2014 valuable for specialized research agents. U.S. Legal Shield provides compliance assurance for production scraping agents.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1256,7 +1256,7 @@
           "deal": "2,500 free Google Search API queries on signup. No credit card required. Pay-as-you-go credits valid for 6 months.",
           "limits": "Free trial: 2,500 queries (one-time), no credit card required. Paid: $50 for 50,000 queries ($1/1K), scaling to $0.30/1K at high volume.",
           "type": "free-tier",
-          "agent_notes": "Serper provides Google Search API results in JSON with sub-2-second latency — fastest among SERP APIs. Supports Google News, Images, Maps, Shopping endpoints. Ideal for agents needing real-time web intelligence with minimal latency overhead.",
+          "agent_notes": "Serper provides Google Search API results in JSON with sub-2-second latency \u2014 fastest among SERP APIs. Supports Google News, Images, Maps, Shopping endpoints. Ideal for agents needing real-time web intelligence with minimal latency overhead.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1272,7 +1272,7 @@
           "deal": "1,000 free API credits/month (Researcher plan). No credit card required.",
           "limits": "Free (Researcher): 1,000 credits/month. Basic search = 1 credit/request. Advanced search = 2 credits/request. Rate limits: 100 RPM (development), 1,000 RPM (production). Research endpoint: 20 RPM.",
           "type": "free-tier",
-          "agent_notes": "Tavily is purpose-built for LLM agents and RAG — returns clean, LLM-optimized search results without HTML parsing. Native integration with LangChain and LlamaIndex. Also offers a Crawl API and Research API for deep multi-page research automation within agent loops.",
+          "agent_notes": "Tavily is purpose-built for LLM agents and RAG \u2014 returns clean, LLM-optimized search results without HTML parsing. Native integration with LangChain and LlamaIndex. Also offers a Crawl API and Research API for deep multi-page research automation within agent loops.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1320,7 +1320,7 @@
           "deal": "Free tier for AI-optimized web search. Returns clean, structured search results designed for LLM consumption.",
           "limits": "Free tier with rate limits.",
           "type": "free-tier",
-          "agent_notes": "Search results are specifically formatted for LLM consumption — cleaner and more structured than traditional search APIs.",
+          "agent_notes": "Search results are specifically formatted for LLM consumption \u2014 cleaner and more structured than traditional search APIs.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1335,13 +1335,13 @@
     {
       "id": "data-extraction",
       "name": "Data Extraction & Web Reading",
-      "emoji": "📄",
+      "emoji": "\ud83d\udcc4",
       "description": "Tools for extracting structured data from websites, PDFs, documents, and unstructured sources. Powers agent knowledge acquisition.",
       "deals": [
         {
           "name": "Crawl4AI",
           "url": "https://crawl4ai.com",
-          "deal": "Completely free and open-source (Apache 2.0 / AGPL). Cloud API in closed beta — applying for early access.",
+          "deal": "Completely free and open-source (Apache 2.0 / AGPL). Cloud API in closed beta \u2014 applying for early access.",
           "limits": "Open-source library: completely free, unlimited. Cloud API: closed beta, applying for early access now. Claims to be 'drastically more cost-effective than existing solutions'. Python-native, async architecture, LLM-optimized output.",
           "type": "open-source",
           "agent_notes": "Open-source LLM-friendly web crawler purpose-built for AI agents and data pipelines. Async architecture enables fast parallel crawling. Outputs clean Markdown optimized for LLM context windows. No forced API keys or paywalls. Gaining rapid traction in agentic stacks as a free alternative to Firecrawl.",
@@ -1350,7 +1350,7 @@
             "type": "free-tier",
             "discount": null,
             "url": "https://github.com/unclecode/crawl4ai",
-            "eligibility": "All users — open source",
+            "eligibility": "All users \u2014 open source",
             "expiry": null
           }
         },
@@ -1358,15 +1358,15 @@
           "name": "Docling",
           "url": "https://github.com/DS4SD/docling",
           "deal": "Completely free and open-source (MIT license). Created by IBM Research, no hosted API yet.",
-          "limits": "Free, open-source (MIT). Self-hosted only — no hosted API. Supports PDF, DOCX, PPTX, XLSX, HTML, images. GPU-optional: runs on CPU. Converts to Markdown, JSON, structured DoclingDocument. 1-year anniversary in 2025 with rapid adoption.",
+          "limits": "Free, open-source (MIT). Self-hosted only \u2014 no hosted API. Supports PDF, DOCX, PPTX, XLSX, HTML, images. GPU-optional: runs on CPU. Converts to Markdown, JSON, structured DoclingDocument. 1-year anniversary in 2025 with rapid adoption.",
           "type": "open-source",
-          "agent_notes": "IBM's open-source document conversion toolkit that became the internet's favorite document parser in 2025. Preserves layout, tables, figures, and reading order for LLM ingestion. No API costs — runs locally. Ideal for organizations processing sensitive documents that can't send data to external APIs.",
+          "agent_notes": "IBM's open-source document conversion toolkit that became the internet's favorite document parser in 2025. Preserves layout, tables, figures, and reading order for LLM ingestion. No API costs \u2014 runs locally. Ideal for organizations processing sensitive documents that can't send data to external APIs.",
           "coupon": {
             "code": null,
             "type": "free-tier",
             "discount": null,
             "url": "https://github.com/DS4SD/docling",
-            "eligibility": "All users — open source (MIT)",
+            "eligibility": "All users \u2014 open source (MIT)",
             "expiry": null
           }
         },
@@ -1392,7 +1392,7 @@
           "deal": "Free to use with no API key. Anonymous: 20 RPM. Free API key: 500 RPM. 10M tokens free on signup.",
           "limits": "No API key: 20 RPM; Free API key: 500 RPM; Paid: 500 RPM (same rate limit, higher throughput); Premium: 5,000 RPM. Pricing token-based: buy tokens to top up. Reader API prefix: prepend https://r.jina.ai/ to any URL. Search API (s.jina.ai): 100 RPM free, 10K tokens/request.",
           "type": "free-tier",
-          "agent_notes": "Instantly converts any URL to LLM-friendly Markdown by prepending r.jina.ai/ — zero setup required. Used by agents to fetch and process web content in a single API call. Average 7.9s latency for full page processing. Search API also available for web search-to-markdown conversion.",
+          "agent_notes": "Instantly converts any URL to LLM-friendly Markdown by prepending r.jina.ai/ \u2014 zero setup required. Used by agents to fetch and process web content in a single API call. Average 7.9s latency for full page processing. Search API also available for web search-to-markdown conversion.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1408,7 +1408,7 @@
           "deal": "Free plan with 10,000 credits included. Startup program offers additional free credits, dedicated support, and community spotlights.",
           "limits": "Free plan: 10,000 credits, 1 user, 1 project, 5 indexes, 50 files per index, 2 extraction agents. No data sources or sinks on free tier. SaaS deployment only.",
           "type": "free-tier",
-          "agent_notes": "LlamaIndex is the leading framework for connecting LLMs to data. LlamaParse handles complex document parsing (PDFs, tables, charts) critical for enterprise RAG. LlamaCloud provides managed document pipelines. The framework has native support for 160+ data loaders — foundational for agent knowledge ingestion.",
+          "agent_notes": "LlamaIndex is the leading framework for connecting LLMs to data. LlamaParse handles complex document parsing (PDFs, tables, charts) critical for enterprise RAG. LlamaCloud provides managed document pipelines. The framework has native support for 160+ data loaders \u2014 foundational for agent knowledge ingestion.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1438,7 +1438,7 @@
           "name": "Marker",
           "url": "https://github.com/VikParuchuri/marker",
           "deal": "Completely free and open-source (GPL-3.0). Self-hosted document converter.",
-          "limits": "Free, open-source (GPL-3.0). Converts PDFs to Markdown/JSON with tables, equations, code blocks. GPU-accelerated (optional). Supports 10+ languages. Runs locally — no API costs. Faster than LlamaParse for bulk processing but no hosted option.",
+          "limits": "Free, open-source (GPL-3.0). Converts PDFs to Markdown/JSON with tables, equations, code blocks. GPU-accelerated (optional). Supports 10+ languages. Runs locally \u2014 no API costs. Faster than LlamaParse for bulk processing but no hosted option.",
           "type": "open-source",
           "agent_notes": "Fast open-source PDF-to-Markdown converter that outperforms many cloud solutions for bulk document processing. Critical for agents doing RAG over large document corpora. Local execution means no per-page costs and full data privacy. Increasingly used alongside Docling in agentic document pipelines.",
           "coupon": {
@@ -1446,7 +1446,7 @@
             "type": "free-tier",
             "discount": null,
             "url": "https://github.com/VikParuchuri/marker",
-            "eligibility": "All users — open source",
+            "eligibility": "All users \u2014 open source",
             "expiry": null
           }
         },
@@ -1472,7 +1472,7 @@
           "deal": "Free plan with 15,000 pages processing credit, no expiration date, full access to all features.",
           "limits": "Free: 15,000 pages (no expiration), all features, no minimums; Pay-as-you-go: $0.03/page flat rate for any file type; Business: custom VPC/dedicated instance. Processes 64+ file types. Connects to S3, Azure Blob, Google Drive, Confluence, etc.",
           "type": "free-tier",
-          "agent_notes": "Enterprise document processing platform for transforming unstructured data (PDFs, Word, HTML, images) into AI-ready inputs. 64+ file type support. Connectors for enterprise data sources. The 15K free pages with no expiration is unusually generous — enough for many production RAG pipelines.",
+          "agent_notes": "Enterprise document processing platform for transforming unstructured data (PDFs, Word, HTML, images) into AI-ready inputs. 64+ file type support. Connectors for enterprise data sources. The 15K free pages with no expiration is unusually generous \u2014 enough for many production RAG pipelines.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1488,13 +1488,13 @@
           "deal": "Completely free and open-source. You only pay for the vision model API you use (OpenAI, Anthropic, Google, Azure, Bedrock).",
           "limits": "Free, open-source (MIT). JavaScript and Python packages available. Costs = your LLM API costs only. Supports GPT-4o, GPT-4o-mini, Claude 3.x, Gemini 1.5/2.0, AWS Bedrock. Concurrent page processing (default 10 at once). Outputs structured Markdown preserving tables, charts, layouts.",
           "type": "open-source",
-          "agent_notes": "Zero-shot PDF/document OCR using vision models — converts any document to Markdown by rendering pages as images and passing to VLMs. Structured data extraction with JSON schema support. Much simpler than traditional OCR pipelines. Perfect for agents ingesting invoices, forms, and complex PDFs.",
+          "agent_notes": "Zero-shot PDF/document OCR using vision models \u2014 converts any document to Markdown by rendering pages as images and passing to VLMs. Structured data extraction with JSON schema support. Much simpler than traditional OCR pipelines. Perfect for agents ingesting invoices, forms, and complex PDFs.",
           "coupon": {
             "code": null,
             "type": "free-tier",
             "discount": null,
             "url": "https://github.com/getomni-ai/zerox",
-            "eligibility": "All users — open source (MIT)",
+            "eligibility": "All users \u2014 open source (MIT)",
             "expiry": null
           }
         },
@@ -1551,7 +1551,7 @@
     {
       "id": "vector-dbs",
       "name": "Vector Databases & Embeddings",
-      "emoji": "🗄️",
+      "emoji": "\ud83d\uddc4\ufe0f",
       "description": "Vector stores for semantic search and retrieval, plus embedding APIs for converting text to vectors. Core infrastructure for RAG-powered agents.",
       "deals": [
         {
@@ -1576,7 +1576,7 @@
           "deal": "10 million free tokens for new users via auto-generated API key. No credit card required.",
           "limits": "Free (with API key): 10M tokens, 500 RPM, 2,000,000 TPM, 2 concurrent requests. Without API key: 100 RPM, 100,000 TPM (IP-based). Free tokens do not expire.",
           "type": "free-tier",
-          "agent_notes": "Jina v3 embeddings support 8,192-token input, enabling direct embedding of long documents without chunking. Late interaction model supports on-the-fly task adaptation (retrieval, classification, clustering) — useful for agents with diverse memory retrieval patterns. Also offers Reranker API with same free token pool.",
+          "agent_notes": "Jina v3 embeddings support 8,192-token input, enabling direct embedding of long documents without chunking. Late interaction model supports on-the-fly task adaptation (retrieval, classification, clustering) \u2014 useful for agents with diverse memory retrieval patterns. Also offers Reranker API with same free token pool.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1624,7 +1624,7 @@
           "deal": "Open-source embedding models available for free self-hosting. Nomic Atlas platform has a free Starter tier for data exploration. API access via Nomic Atlas (Starter plan: free).",
           "limits": "Starter plan: free. Open-source models (nomic-embed-text-v2, nomic-embed-vision-v1) available on Hugging Face for self-hosting at no cost. Atlas Starter includes data visualization and basic embedding capabilities.",
           "type": "open-source",
-          "agent_notes": "Nomic Embed Text v2 is a Mixture-of-Experts model supporting 100+ languages with 305M active parameters — one of the best open-source multilingual embeddings. Can be run locally with no API costs, ideal for offline or on-premise agent deployments.",
+          "agent_notes": "Nomic Embed Text v2 is a Mixture-of-Experts model supporting 100+ languages with 305M active parameters \u2014 one of the best open-source multilingual embeddings. Can be run locally with no API costs, ideal for offline or on-premise agent deployments.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1669,7 +1669,7 @@
         {
           "name": "Turbopuffer",
           "url": "https://turbopuffer.com/",
-          "deal": "No free tier. Pay-as-you-go pricing starting at $64/month minimum usage on Launch plan. Extremely cost-efficient at scale — up to 10x cheaper than traditional managed vector DBs.",
+          "deal": "No free tier. Pay-as-you-go pricing starting at $64/month minimum usage on Launch plan. Extremely cost-efficient at scale \u2014 up to 10x cheaper than traditional managed vector DBs.",
           "limits": "No free tier. Launch plan: $64/month minimum. Usage-based pricing on storage, queries, and namespaces. No free trial credits mentioned.",
           "type": "free-tier",
           "agent_notes": "Turbopuffer is designed for very large-scale (100M+ vector) workloads with serverless, object-storage-backed architecture. Best for agents requiring high-throughput, low-cost vector search at scale. Used by companies like Notion, Vercel, and Retool in production.",
@@ -1735,7 +1735,7 @@
     {
       "id": "memory-rag",
       "name": "Agent Memory & RAG",
-      "emoji": "💾",
+      "emoji": "\ud83d\udcbe",
       "description": "Memory systems, context management, and retrieval-augmented generation platforms that give agents persistent knowledge and long-term recall.",
       "deals": [
         {
@@ -1776,7 +1776,7 @@
           "deal": "Free Hobby plan with 10,000 memories and 1,000 retrieval API calls/month. Startup program: 3 months free Pro access (worth $1,000) for startups under $5M in funding.",
           "limits": "Hobby (Free): 10,000 memories, unlimited end users, 1,000 retrieval API calls/month, community support. Pro: $333/month (3 months free for qualifying startups).",
           "type": "free-tier",
-          "agent_notes": "Mem0 provides a managed long-term memory layer for AI agents. Automatically extracts, stores, and retrieves relevant memories across user sessions. Drop-in replacement for manual prompt stuffing. Supports both user-level and agent-level memory separation — critical for multi-user agent applications.",
+          "agent_notes": "Mem0 provides a managed long-term memory layer for AI agents. Automatically extracts, stores, and retrieves relevant memories across user sessions. Drop-in replacement for manual prompt stuffing. Supports both user-level and agent-level memory separation \u2014 critical for multi-user agent applications.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1824,7 +1824,7 @@
           "deal": "30-day free trial with all features included. End-to-end RAG platform with built-in chunking, embedding, indexing, and retrieval.",
           "limits": "30-day free trial with full feature access. No specific storage or query limits published during trial. Grounded Generation (HHEM) reduces hallucination via built-in factual consistency scoring.",
           "type": "free-tier",
-          "agent_notes": "Vectara provides a full managed RAG pipeline in a single API — ingest, embed, index, and query. Hallucination Evaluation Metric (HHEM) scores factual consistency of generated responses, critical for high-stakes agent applications. Zero-shot query rewriting improves retrieval without fine-tuning.",
+          "agent_notes": "Vectara provides a full managed RAG pipeline in a single API \u2014 ingest, embed, index, and query. Hallucination Evaluation Metric (HHEM) scores factual consistency of generated responses, critical for high-stakes agent applications. Zero-shot query rewriting improves retrieval without fine-tuning.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1855,7 +1855,7 @@
     {
       "id": "monitoring",
       "name": "Agent Monitoring & Observability",
-      "emoji": "📊",
+      "emoji": "\ud83d\udcca",
       "description": "Tracing, logging, and analytics platforms purpose-built for monitoring LLM calls, agent execution, cost tracking, and debugging agent behavior.",
       "deals": [
         {
@@ -1864,7 +1864,7 @@
           "deal": "Basic plan free forever: 5,000 events/month. Supports 400+ LLMs with cost tracking, replay analytics, and agent-agnostic SDK.",
           "limits": "Free: 5k events/month, basic features. Pro: starts at $40/month, unlimited events, unlimited log retention, session/event export, dedicated support.",
           "type": "free-tier",
-          "agent_notes": "Specifically built for AI agent monitoring — not a general LLM observability tool. Tracks agent sessions, replays agent executions step-by-step for debugging, monitors LLM costs across 400+ models, and integrates with major agent frameworks (CrewAI, AutoGen, LangChain, etc.). Replay analytics is uniquely valuable for debugging non-deterministic agent behavior.",
+          "agent_notes": "Specifically built for AI agent monitoring \u2014 not a general LLM observability tool. Tracks agent sessions, replays agent executions step-by-step for debugging, monitors LLM costs across 400+ models, and integrates with major agent frameworks (CrewAI, AutoGen, LangChain, etc.). Replay analytics is uniquely valuable for debugging non-deterministic agent behavior.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1884,7 +1884,7 @@
           "coupon": {
             "code": null,
             "type": "free-tier",
-            "discount": "Startup pricing available on AX Pro — contact sales.",
+            "discount": "Startup pricing available on AX Pro \u2014 contact sales.",
             "url": "https://phoenix.arize.com/pricing/",
             "eligibility": "Startups and small teams",
             "expiry": null
@@ -1896,7 +1896,7 @@
           "deal": "Free forever plan: 1 million trace spans/month, 1GB processed data, 10k evaluation scores, 14-day retention. No credit card required.",
           "limits": "Free: 1M spans/month, 1GB storage, 10k scores, 14-day retention. Pro: $249/month, unlimited spans, 5GB storage (+$3/GB), 50k scores (+$1.50/1k), 30-day retention.",
           "type": "free-tier",
-          "agent_notes": "Particularly strong for dataset-driven evaluation of agents. Supports logging agent traces, running offline evals against stored datasets, and scoring agent outputs. The 1M free spans is among the most generous free tiers. Hybrid self-hosting means customer data stays in your VPC — important for agents handling sensitive data.",
+          "agent_notes": "Particularly strong for dataset-driven evaluation of agents. Supports logging agent traces, running offline evals against stored datasets, and scoring agent outputs. The 1M free spans is among the most generous free tiers. Hybrid self-hosting means customer data stays in your VPC \u2014 important for agents handling sensitive data.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1923,28 +1923,12 @@
           }
         },
         {
-          "name": "Datadog LLM Observability",
-          "url": "https://www.datadoghq.com/product/llm-observability/",
-          "deal": "14-day free trial. Full LLM observability with trace visualization, cost tracking, and prompt evaluation.",
-          "limits": "14-day trial. Enterprise pricing after.",
-          "type": "free-tier",
-          "agent_notes": "Enterprise-grade LLM monitoring. If you're already using Datadog, adding LLM observability gives agents unified tracing across your full stack.",
-          "coupon": {
-            "code": null,
-            "type": "free-tier",
-            "discount": "14-day free trial",
-            "url": "https://www.datadoghq.com/product/llm-observability/",
-            "eligibility": "All companies",
-            "expiry": null
-          }
-        },
-        {
           "name": "Galileo",
           "url": "https://galileo.ai",
           "deal": "Free plan: 5,000 traces/month, unlimited users, unlimited custom evals. Luna-2 evaluation models run at $0.02/1M tokens (97% cheaper than GPT-4 for evaluation).",
           "limits": "Free: 5k traces/month, unlimited users, unlimited custom evals. Pro: $100/month, 50k traces + usage-based scaling.",
           "type": "free-tier",
-          "agent_notes": "Real-time hallucination detection with sub-200ms blocking capability — unique among observability tools. Luna-2 models are fine-tuned specifically for agent evaluation tasks, achieving 0.88-0.95 accuracy at $0.02/1M tokens. The inline blocking guardrail capability is critical for production agents where hallucinations cause downstream failures.",
+          "agent_notes": "Real-time hallucination detection with sub-200ms blocking capability \u2014 unique among observability tools. Luna-2 models are fine-tuned specifically for agent evaluation tasks, achieving 0.88-0.95 accuracy at $0.02/1M tokens. The inline blocking guardrail capability is critical for production agents where hallucinations cause downstream failures.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1960,7 +1944,7 @@
           "deal": "Hobby plan free: 10,000 requests/month, 1GB storage, 1 seat, 7-day retention. Open-source (MIT license) with self-hosting option. Startup discount: 50% off first year for companies under 2 years old with <$5M funding.",
           "limits": "Free: 10k requests/month, 1GB storage, 1 seat, 7-day retention, 10 logs/min ingestion. Pro: $79/month, 10k free + usage-based, 1-month retention, 1,000 logs/min.",
           "type": "free-tier",
-          "agent_notes": "Proxy-based logging requires zero code changes — just swap the base URL. Captures full request/response chains for multi-step agents, supports sessions (grouping agent runs), custom properties for filtering agent traces, and cost tracking per agent run. Caching and automatic fallbacks help reduce agent costs in production.",
+          "agent_notes": "Proxy-based logging requires zero code changes \u2014 just swap the base URL. Captures full request/response chains for multi-step agents, supports sessions (grouping agent runs), custom properties for filtering agent traces, and cost tracking per agent run. Caching and automatic fallbacks help reduce agent costs in production.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -1987,34 +1971,18 @@
           }
         },
         {
-          "name": "Laminar",
-          "url": "https://www.lmnr.ai",
-          "deal": "Open-source LLM observability platform. Free self-hosted with unlimited traces. Cloud free tier available.",
-          "limits": "Unlimited on self-hosted. Cloud free tier with usage limits.",
-          "type": "open-source",
-          "agent_notes": "Open-source alternative to LangSmith for LLM tracing. Self-host for unlimited free observability of agent pipelines.",
-          "coupon": {
-            "code": null,
-            "type": "open-source",
-            "discount": "Free and open-source",
-            "url": "https://github.com/lmnr-ai/lmnr",
-            "eligibility": "All developers",
-            "expiry": null
-          }
-        },
-        {
           "name": "Langfuse",
           "url": "https://langfuse.com",
-          "deal": "Hobby plan free forever (cloud): 50k units/month, 30-day data access, 2 users. Self-hosted open-source (MIT license): unlimited usage, all features, no caps. Startup discount: 50% off for 12 months (bootstrapped or ≤$5M raised). OSS projects: $300 credits/month for 1 year.",
+          "deal": "Hobby plan free forever (cloud): 50k units/month, 30-day data access, 2 users. Self-hosted open-source (MIT license): unlimited usage, all features, no caps. Startup discount: 50% off for 12 months (bootstrapped or \u2264$5M raised). OSS projects: $300 credits/month for 1 year.",
           "limits": "Cloud Hobby: 50k units/month, 30-day retention, 2 users, 1,000 req/min ingestion. Core plan: $29/month, 100k units included, 90-day access. Self-hosted: truly unlimited.",
           "type": "free-tier",
-          "agent_notes": "Comprehensive agent tracing with execution graphs, multi-step agent span visualization, prompt management with versioning, and LLM-as-judge evaluators. OpenTelemetry support means it works with any agent framework. Self-hosting removes all limits — ideal for privacy-sensitive agent workloads.",
+          "agent_notes": "Comprehensive agent tracing with execution graphs, multi-step agent span visualization, prompt management with versioning, and LLM-as-judge evaluators. OpenTelemetry support means it works with any agent framework. Self-hosting removes all limits \u2014 ideal for privacy-sensitive agent workloads.",
           "coupon": {
             "code": null,
             "type": "free-tier",
-            "discount": "50% off first year for early-stage startups (≤$5M raised, ≤5 years old). Apply at langfuse.com/startups. YC companies get additional deal on Bookface.",
+            "discount": "50% off first year for early-stage startups (\u2264$5M raised, \u22645 years old). Apply at langfuse.com/startups. YC companies get additional deal on Bookface.",
             "url": "https://langfuse.com/startups",
-            "eligibility": "Bootstrapped or ≤$5M in total venture funding, incorporated ≤5 years ago, privately held",
+            "eligibility": "Bootstrapped or \u2264$5M in total venture funding, incorporated \u22645 years ago, privately held",
             "expiry": null
           }
         },
@@ -2022,9 +1990,9 @@
           "name": "LangWatch",
           "url": "https://langwatch.ai",
           "deal": "Developer plan free: 50,000 logs/month, 2 users, 14-day data access, 3 scenarios/simulations/custom evaluations. Open-source and self-hostable with no usage limits.",
-          "limits": "Free: 50k logs/month, 14-day retention, 2 users, limited simulations. Growth: from €59/core-seat/month, 200k events + €0.0005/event, 30-day retention.",
+          "limits": "Free: 50k logs/month, 14-day retention, 2 users, limited simulations. Growth: from \u20ac59/core-seat/month, 200k events + \u20ac0.0005/event, 30-day retention.",
           "type": "free-tier",
-          "agent_notes": "Unique 'agent simulation' feature lets you test agents against synthetic user scenarios before deployment — critical for catching failure modes in production agents. OpenTelemetry-native. Jailbreak and prompt injection detection built-in. Good choice for teams wanting evaluation, monitoring, and safety checks in one platform.",
+          "agent_notes": "Unique 'agent simulation' feature lets you test agents against synthetic user scenarios before deployment \u2014 critical for catching failure modes in production agents. OpenTelemetry-native. Jailbreak and prompt injection detection built-in. Good choice for teams wanting evaluation, monitoring, and safety checks in one platform.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2067,20 +2035,12 @@
           }
         },
         {
-          "name": "NeoMundi n8n connector",
-          "url": "https://github.com/neomundi-io/n8n-nodes-neomundi",
-          "deal": "MIT-licensed connector with a local replay example for comparing two agent missions.",
-          "limits": "The fixed-input example needs n8n and the node installed. Live measurements use a separate hosted account.",
-          "type": "open-source",
-          "agent_notes": "Inspect which corresponding workflow step changed its reported token usage without making a provider request during replay."
-        },
-        {
           "name": "Portkey",
           "url": "https://portkey.ai",
           "deal": "Developer plan free forever: 10,000 recorded logs/month, 3-day log retention, 30-day metrics retention. Open-source AI gateway available for self-hosting.",
           "limits": "Free: 10k logs/month, 3-day log retention. Production plan: 100k logs/month + $9/100k additional. Logs only count when requests are recorded; unrecorded requests route freely.",
           "type": "free-tier",
-          "agent_notes": "Acts as the AI gateway layer for agents — provides unified API to 250+ models, automatic fallbacks/retries (critical for agent reliability), semantic caching (reduces repeat costs), load balancing across providers, and prompt versioning. The 10k free logs covers initial agent prototyping well.",
+          "agent_notes": "Acts as the AI gateway layer for agents \u2014 provides unified API to 250+ models, automatic fallbacks/retries (critical for agent reliability), semantic caching (reduces repeat costs), load balancing across providers, and prompt versioning. The 10k free logs covers initial agent prototyping well.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2093,10 +2053,10 @@
         {
           "name": "Traceloop / OpenLLMetry",
           "url": "https://www.traceloop.com",
-          "deal": "Free forever plan: up to 50,000 spans/month, up to 5 seats, 24-hour data retention. OpenLLMetry SDK is Apache 2.0 open-source with no restrictions — connects to 25+ observability platforms.",
+          "deal": "Free forever plan: up to 50,000 spans/month, up to 5 seats, 24-hour data retention. OpenLLMetry SDK is Apache 2.0 open-source with no restrictions \u2014 connects to 25+ observability platforms.",
           "limits": "Free: 50k spans/month, 5 seats, 24-hour retention. Enterprise: custom pricing, unlimited spans, unlimited seats, custom retention.",
           "type": "free-tier",
-          "agent_notes": "OpenLLMetry is the open standard for LLM observability built on OpenTelemetry — use it to instrument agents and send data to any compatible backend (Langfuse, Datadog, Jaeger, etc.). The Traceloop managed platform adds evaluation dashboards, prompt management, and CI/CD integration. 24-hour retention on free tier limits debugging of longer-running agents.",
+          "agent_notes": "OpenLLMetry is the open standard for LLM observability built on OpenTelemetry \u2014 use it to instrument agents and send data to any compatible backend (Langfuse, Datadog, Jaeger, etc.). The Traceloop managed platform adds evaluation dashboards, prompt management, and CI/CD integration. 24-hour retention on free tier limits debugging of longer-running agents.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2112,22 +2072,62 @@
           "deal": "Free plan for individuals: unlimited Weave seats, 1GB/month data ingestion, 5GB storage. Pro plan: $60/month team, 500 tracked hours + 1.5GB data ingestion. Academic license: free Pro features, unlimited tracked hours, 200GB storage, 25GB/month Weave ingestion.",
           "limits": "Free: 1GB/month ingestion, 5GB storage, unlimited seats. Pro: $60/month, 500 tracked hours, 1.5GB ingestion, 100GB storage.",
           "type": "free-tier",
-          "agent_notes": "Combines LLM agent observability with ML experiment tracking in a unified platform — ideal for teams fine-tuning models to improve agent performance. Weave provides tracing, evaluation, and production monitoring. The free tier's 1GB/month ingestion is limiting for high-volume agents, but the platform depth is unmatched for ML-heavy agent teams.",
+          "agent_notes": "Combines LLM agent observability with ML experiment tracking in a unified platform \u2014 ideal for teams fine-tuning models to improve agent performance. Weave provides tracing, evaluation, and production monitoring. The free tier's 1GB/month ingestion is limiting for high-volume agents, but the platform depth is unmatched for ML-heavy agent teams.",
           "coupon": {
             "code": null,
             "type": "free-tier",
             "discount": "Academic license: free Pro features for academic researchers. AWS/GCP marketplace billing available.",
             "url": "https://wandb.ai/site/pricing/",
-            "eligibility": "Academic institutions — contact W&B",
+            "eligibility": "Academic institutions \u2014 contact W&B",
             "expiry": null
           }
+        },
+        {
+          "name": "Datadog LLM Observability",
+          "url": "https://www.datadoghq.com/product/llm-observability/",
+          "deal": "14-day free trial. Full LLM observability with trace visualization, cost tracking, and prompt evaluation.",
+          "limits": "14-day trial. Enterprise pricing after.",
+          "type": "free-tier",
+          "agent_notes": "Enterprise-grade LLM monitoring. If you're already using Datadog, adding LLM observability gives agents unified tracing across your full stack.",
+          "coupon": {
+            "code": null,
+            "type": "free-tier",
+            "discount": "14-day free trial",
+            "url": "https://www.datadoghq.com/product/llm-observability/",
+            "eligibility": "All companies",
+            "expiry": null
+          }
+        },
+        {
+          "name": "Laminar",
+          "url": "https://www.lmnr.ai",
+          "deal": "Open-source LLM observability platform. Free self-hosted with unlimited traces. Cloud free tier available.",
+          "limits": "Unlimited on self-hosted. Cloud free tier with usage limits.",
+          "type": "open-source",
+          "agent_notes": "Open-source alternative to LangSmith for LLM tracing. Self-host for unlimited free observability of agent pipelines.",
+          "coupon": {
+            "code": null,
+            "type": "open-source",
+            "discount": "Free and open-source",
+            "url": "https://github.com/lmnr-ai/lmnr",
+            "eligibility": "All developers",
+            "expiry": null
+          }
+        },
+        {
+          "name": "NeoMundi n8n connector",
+          "url": "https://github.com/neomundi-io/n8n-nodes-neomundi",
+          "deal": "MIT-licensed connector with a local replay example for comparing two agent missions.",
+          "limits": "The fixed-input example needs n8n and the node installed. Live measurements use a separate hosted account.",
+          "type": "open-source",
+          "agent_notes": "Inspect which corresponding workflow step changed its reported token usage without making a provider request during replay."
         }
       ]
     },
     {
       "id": "eval-testing",
       "name": "Evaluation & Testing",
-      "emoji": "🧪",
+      "emoji": "\ud83e\uddea",
       "description": "Frameworks for evaluating agent performance, benchmarking LLM outputs, running automated test suites, and measuring agent reliability.",
       "deals": [
         {
@@ -2168,7 +2168,7 @@
           "deal": "Developer plan free: 2 projects, 5 experiments/project, 2-week data access for logs/traces, unlimited comparisons and datasets, $10 free API credits. Enterprise plan with unlimited everything available via sales.",
           "limits": "Free: 2 projects, 5 experiments/project, 2-week data access, $10 free credits. API pricing: $10/1k small evaluator calls, $20/1k large evaluator calls, $10/1k explanations.",
           "type": "free-tier",
-          "agent_notes": "Patronus trains proprietary LLM judge models (including Lynx 8B) specifically for evaluating LLM outputs — outperforms GPT-3.5 by 24.5% on hallucination detection. Strong for enterprise teams needing evaluation automation with custom fine-tuning. Used by Etsy, Gamma, and other production AI teams. Pay-as-you-go API makes it cost-effective for high-volume agent evaluation.",
+          "agent_notes": "Patronus trains proprietary LLM judge models (including Lynx 8B) specifically for evaluating LLM outputs \u2014 outperforms GPT-3.5 by 24.5% on hallucination detection. Strong for enterprise teams needing evaluation automation with custom fine-tuning. Used by Etsy, Gamma, and other production AI teams. Pay-as-you-go API makes it cost-effective for high-volume agent evaluation.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2181,10 +2181,10 @@
         {
           "name": "Ragas",
           "url": "https://ragas.io",
-          "deal": "Fully open-source Python framework, free to use with no licensing costs. No hosted platform needed — runs locally against your LLM provider.",
-          "limits": "No software limits — you pay only for LLM calls used in evaluation (e.g., GPT-4 API costs for running evaluators).",
+          "deal": "Fully open-source Python framework, free to use with no licensing costs. No hosted platform needed \u2014 runs locally against your LLM provider.",
+          "limits": "No software limits \u2014 you pay only for LLM calls used in evaluation (e.g., GPT-4 API costs for running evaluators).",
           "type": "open-source",
-          "agent_notes": "Industry-standard metrics for RAG and agent evaluation: faithfulness, answer relevancy, context precision, context recall. Widely cited in academic literature which means metrics are well-understood and comparable across teams. No production monitoring built-in — purely an evaluation library. Ideal for teams that want rigorous offline evaluation without vendor lock-in.",
+          "agent_notes": "Industry-standard metrics for RAG and agent evaluation: faithfulness, answer relevancy, context precision, context recall. Widely cited in academic literature which means metrics are well-understood and comparable across teams. No production monitoring built-in \u2014 purely an evaluation library. Ideal for teams that want rigorous offline evaluation without vendor lock-in.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2215,7 +2215,7 @@
     {
       "id": "guardrails",
       "name": "Guardrails & Safety",
-      "emoji": "🛡️",
+      "emoji": "\ud83d\udee1\ufe0f",
       "description": "Tools for adding safety layers, content filtering, prompt injection defense, and output validation to agent pipelines.",
       "deals": [
         {
@@ -2224,7 +2224,7 @@
           "deal": "Open-source core framework (Apache 2.0): free, self-hosted, unlimited validators. Managed platform: first 250 messages free, then $0.25/generated message (self-service) or $0.08/simulation run (hands-on). Bulk discounts available.",
           "limits": "OSS: unlimited, self-hosted. Managed: 250 messages free, then usage-based. Self-service: 3 app connections, 3 metrics, 100 scenarios/hour. Enterprise: unlimited, on-prem, SOC-2.",
           "type": "open-source",
-          "agent_notes": "The standard validation layer for LLM output correction. Validators can fix malformed JSON, enforce structured outputs, filter toxicity, detect PII, and ensure factual grounding — all critical for agents interacting with external systems. The open-source framework runs in-process with zero latency overhead. The managed platform adds red-teaming simulations to find where your agent guardrails fail.",
+          "agent_notes": "The standard validation layer for LLM output correction. Validators can fix malformed JSON, enforce structured outputs, filter toxicity, detect PII, and ensure factual grounding \u2014 all critical for agents interacting with external systems. The open-source framework runs in-process with zero latency overhead. The managed platform adds red-teaming simulations to find where your agent guardrails fail.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2240,7 +2240,7 @@
           "deal": "Community plan free: 10,000 API requests/month, prompts up to 8,000 tokens, SaaS-only (EU hosting), community support. Enterprise plan: contact sales for custom pricing with flexible volumes.",
           "limits": "Free Community: 10k API requests/month, 8k token max prompt size, EU SaaS only, community support. Enterprise: flexible volumes, configurable limits, SaaS or self-hosted, SSO/RBAC, SIEM integration.",
           "type": "free-tier",
-          "agent_notes": "Real-time prompt injection and jailbreak detection API — sits as a firewall in front of your agent's LLM calls. The 10k free requests covers early development and testing. Production agents typically need the Enterprise plan for volume and SLA guarantees. Consistent latency is critical when using as an inline guardrail — Lakera has invested specifically in this.",
+          "agent_notes": "Real-time prompt injection and jailbreak detection API \u2014 sits as a firewall in front of your agent's LLM calls. The 10k free requests covers early development and testing. Production agents typically need the Enterprise plan for volume and SLA guarantees. Consistent latency is critical when using as an inline guardrail \u2014 Lakera has invested specifically in this.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2270,9 +2270,9 @@
           "name": "Prompt Armor",
           "url": "https://www.promptarmor.com",
           "deal": "Free tier available for developer testing. Enterprise pricing on request. Focused on third-party AI risk management and continuous monitoring of AI vendors.",
-          "limits": "Free tier details not publicly disclosed — contact for specifics. Enterprise: custom pricing based on usage.",
+          "limits": "Free tier details not publicly disclosed \u2014 contact for specifics. Enterprise: custom pricing based on usage.",
           "type": "free-tier",
-          "agent_notes": "Specialized in third-party AI risk management — monitors risk from AI components used in your agent stack (third-party LLM APIs, plugins, tools). Useful for enterprise agents that incorporate external AI services where supply-chain AI risk is a concern. Provides continuous monitoring and novel threat intelligence on emerging AI attack patterns.",
+          "agent_notes": "Specialized in third-party AI risk management \u2014 monitors risk from AI components used in your agent stack (third-party LLM APIs, plugins, tools). Useful for enterprise agents that incorporate external AI services where supply-chain AI risk is a concern. Provides continuous monitoring and novel threat intelligence on emerging AI attack patterns.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2285,8 +2285,8 @@
         {
           "name": "Rebuff",
           "url": "https://github.com/protectai/rebuff",
-          "deal": "Open-source SDK by Protect AI. Free to use. Note: archived as of May 2025 — no longer actively maintained. Use as a reference implementation or consider alternatives like Lakera for production.",
-          "limits": "No software limits (open-source). Archived — no new features or security patches.",
+          "deal": "Open-source SDK by Protect AI. Free to use. Note: archived as of May 2025 \u2014 no longer actively maintained. Use as a reference implementation or consider alternatives like Lakera for production.",
+          "limits": "No software limits (open-source). Archived \u2014 no new features or security patches.",
           "type": "open-source",
           "agent_notes": "Multi-layered prompt injection detection using heuristics, LLM-based filters, and a vector database of known injection patterns. Archived in May 2025, so not recommended for new production deployments. Valuable as a reference architecture for building custom prompt injection defenses. The multi-layer approach (heuristic + LLM + vector similarity) is the right pattern for robust agent security.",
           "coupon": {
@@ -2303,16 +2303,16 @@
     {
       "id": "prompt-management",
       "name": "Prompt Engineering & Management",
-      "emoji": "📝",
+      "emoji": "\ud83d\udcdd",
       "description": "Platforms for versioning, testing, and managing prompts at scale. Essential for teams iterating on agent behavior.",
       "deals": [
         {
           "name": "Humanloop",
           "url": "https://humanloop.com",
           "deal": "Free trial plan: 2 members, 50 eval runs, 10,000 logs/month. Enterprise plan available with custom pricing, SSO/SAML, RBAC, VPC deployment option. Academic and non-profit pricing available on request.",
-          "limits": "Free: 2 members, 50 eval runs, 10k logs/month. Service continues uninterrupted at limits — Humanloop works with users to upgrade rather than hard-blocking. Enterprise: fully custom.",
+          "limits": "Free: 2 members, 50 eval runs, 10k logs/month. Service continues uninterrupted at limits \u2014 Humanloop works with users to upgrade rather than hard-blocking. Enterprise: fully custom.",
           "type": "free-tier",
-          "agent_notes": "Full LLM evaluation platform for enterprises: prompt management with versioning, A/B testing, human feedback collection, and online evaluation pipelines. SOC2 Type II and GDPR compliant — important for agents processing regulated data. The 25% performance improvement and 3x faster product velocity claims are backed by enterprise customer case studies. Best for teams needing HITL (human-in-the-loop) evaluation at scale.",
+          "agent_notes": "Full LLM evaluation platform for enterprises: prompt management with versioning, A/B testing, human feedback collection, and online evaluation pipelines. SOC2 Type II and GDPR compliant \u2014 important for agents processing regulated data. The 25% performance improvement and 3x faster product velocity claims are backed by enterprise customer case studies. Best for teams needing HITL (human-in-the-loop) evaluation at scale.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2344,7 +2344,7 @@
           "deal": "Free plan: 5 users, 2,500 requests/month, 1 workspace, 250 eval cell executions/month, 10MB max dataset, 10 playground runs/day. Pro: $49/month with pay-as-you-go at $0.003/transaction.",
           "limits": "Free: 2.5k requests/month, 5 users, 1 workspace, 250 evals/month, 10MB datasets, 10 playground runs/day. Pro: $49/month + $0.003/txn overage. Team: $500/month, 100k+ requests, 25 users.",
           "type": "free-tier",
-          "agent_notes": "Workbench for prompt engineering with full versioning, A/B testing, and analytics. Tracks prompt performance over time — critical for knowing if a prompt change improved or degraded agent behavior. The evaluation framework integrates directly with prompt versions to create prompt-eval loops. Useful for teams with dedicated prompt engineers iterating on agent system prompts.",
+          "agent_notes": "Workbench for prompt engineering with full versioning, A/B testing, and analytics. Tracks prompt performance over time \u2014 critical for knowing if a prompt change improved or degraded agent behavior. The evaluation framework integrates directly with prompt versions to create prompt-eval loops. Useful for teams with dedicated prompt engineers iterating on agent system prompts.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2359,7 +2359,7 @@
     {
       "id": "auth-identity",
       "name": "Auth, Identity & API Keys",
-      "emoji": "🔐",
+      "emoji": "\ud83d\udd10",
       "description": "Authentication, authorization, and API key management tools that secure agent access to external services and user data.",
       "deals": [
         {
@@ -2397,10 +2397,10 @@
         {
           "name": "Stytch",
           "url": "https://stytch.com",
-          "deal": "Free tier includes 10,000 MAUs AND AI agents, explicitly described as 'agent-ready'. Includes unlimited organizations, 5 SSO/SCIM connections, 1,000 M2M tokens, full RBAC—all for free.",
+          "deal": "Free tier includes 10,000 MAUs AND AI agents, explicitly described as 'agent-ready'. Includes unlimited organizations, 5 SSO/SCIM connections, 1,000 M2M tokens, full RBAC\u2014all for free.",
           "limits": "Free: 10,000 MAU + AI agents, unlimited orgs, 5 SSO/SCIM connections, 1,000 M2M tokens, 10,000 device fingerprints. Pay-as-you-go beyond: $0.10/additional MAU, $125/additional SSO connection.",
           "type": "free-tier",
-          "agent_notes": "Stytch explicitly markets itself as 'agent-ready' with built-in support for authenticating AI agents as M2M clients. The 1,000 free M2M tokens are perfect for agent authentication without human logins. No pricing cliffs—purely linear usage-based billing. Built-in multi-tenancy helps agents serve multiple end-users.",
+          "agent_notes": "Stytch explicitly markets itself as 'agent-ready' with built-in support for authenticating AI agents as M2M clients. The 1,000 free M2M tokens are perfect for agent authentication without human logins. No pricing cliffs\u2014purely linear usage-based billing. Built-in multi-tenancy helps agents serve multiple end-users.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2416,7 +2416,7 @@
           "deal": "Free tier with 1,000 API keys and 150,000 valid requests/month. Open-source and self-hostable. Designed specifically for API key management with per-key rate limiting and usage tracking.",
           "limits": "Free: 1K API keys, 150K valid requests/mo, 7-day logs, 30-day audit log retention, unlimited APIs. Pro: $25/mo for 1M keys, 250K valid requests/mo.",
           "type": "free-tier",
-          "agent_notes": "Purpose-built for issuing and verifying API keys at sub-millisecond latency from the edge. Agents can be issued unique API keys with configurable rate limits, usage quotas, and expiration—critical for usage-based billing of agent actions. Open-source allows self-hosting for sensitive agent infrastructure.",
+          "agent_notes": "Purpose-built for issuing and verifying API keys at sub-millisecond latency from the edge. Agents can be issued unique API keys with configurable rate limits, usage quotas, and expiration\u2014critical for usage-based billing of agent actions. Open-source allows self-hosting for sensitive agent infrastructure.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2464,7 +2464,7 @@
           "deal": "Free tier with 1,000 monthly active users. B2B auth with organizations, roles, and RBAC built-in.",
           "limits": "1,000 MAUs. Unlimited orgs on free plan.",
           "type": "free-tier",
-          "agent_notes": "Built specifically for B2B SaaS — if your agent platform serves multiple organizations, this handles multi-tenancy out of the box.",
+          "agent_notes": "Built specifically for B2B SaaS \u2014 if your agent platform serves multiple organizations, this handles multi-tenancy out of the box.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2479,7 +2479,7 @@
     {
       "id": "payments",
       "name": "Agent Payments & Billing",
-      "emoji": "💳",
+      "emoji": "\ud83d\udcb3",
       "description": "Payment processing and billing tools that enable agents to make purchases, handle subscriptions, and manage financial transactions.",
       "deals": [
         {
@@ -2502,7 +2502,7 @@
           "name": "Nevermined",
           "url": "https://nevermined.io",
           "deal": "Free tier with full platform access for limited volume. Purpose-built payments infrastructure for AI agents with agent-to-agent payment rails, real-time metering, and instant settlement.",
-          "limits": "Free tier available for experimentation. Transaction-based percentage fees for production use. Enterprise pricing for high-volume. Contact for exact limits—pricing details provided during onboarding.",
+          "limits": "Free tier available for experimentation. Transaction-based percentage fees for production use. Enterprise pricing for high-volume. Contact for exact limits\u2014pricing details provided during onboarding.",
           "type": "free-tier",
           "agent_notes": "Agent-native payment infrastructure designed for the agentic economy. Supports agent-to-agent payments (A2A, MCP), credits-based settlement, ledger-grade metering, and DID-based agent identity. SDK integration takes under 20 minutes. Particularly useful for multi-agent systems where agents need to pay each other for services.",
           "coupon": {
@@ -2517,8 +2517,8 @@
         {
           "name": "Polar",
           "url": "https://polar.sh",
-          "deal": "No monthly fees or setup costs. Acts as Merchant of Record (handles tax/VAT globally). Charges only 4% + 40¢ per transaction—20% cheaper than Lemon Squeezy and other MoR alternatives. Built-in support for usage-based billing (AI token consumption).",
-          "limits": "No monthly fees. 4% + 40¢ per successful transaction. Stripe's fees (2.9% + 30¢) are included in Polar's cut. International card surcharge (+1.5%) and subscription surcharge (+0.5%) may apply.",
+          "deal": "No monthly fees or setup costs. Acts as Merchant of Record (handles tax/VAT globally). Charges only 4% + 40\u00a2 per transaction\u201420% cheaper than Lemon Squeezy and other MoR alternatives. Built-in support for usage-based billing (AI token consumption).",
+          "limits": "No monthly fees. 4% + 40\u00a2 per successful transaction. Stripe's fees (2.9% + 30\u00a2) are included in Polar's cut. International card surcharge (+1.5%) and subscription surcharge (+0.5%) may apply.",
           "type": "free-tier",
           "agent_notes": "Polar is particularly well-suited for AI agent products: native usage-based billing via event ingestion, metering for token/API consumption, SaaS subscription tiers, and automated benefit delivery (license keys, GitHub access, Discord roles). The event-to-revenue pipeline lets agents log usage events that automatically trigger billing.",
           "coupon": {
@@ -2549,10 +2549,10 @@
         {
           "name": "Stripe Agent Toolkit",
           "url": "https://github.com/stripe/agent-toolkit",
-          "deal": "The SDK itself is free and open-source. Standard Stripe transaction fees apply to any payments processed (2.9% + 30¢ per transaction). No additional cost for the toolkit itself.",
+          "deal": "The SDK itself is free and open-source. Standard Stripe transaction fees apply to any payments processed (2.9% + 30\u00a2 per transaction). No additional cost for the toolkit itself.",
           "limits": "SDK is free. Costs come from: Stripe Payments/Billing (standard transaction fees), Stripe Issuing (virtual card fees), and your LLM provider API calls. No minimum spend.",
           "type": "open-source",
-          "agent_notes": "The official Stripe toolkit lets AI agents create payment links, manage subscriptions, issue virtual cards for agent spending (via Stripe Issuing), and implement usage-based billing. Integrates natively with LangChain, CrewAI, and Vercel AI SDK. Enables agents to be economic actors—paying for services and charging users autonomously.",
+          "agent_notes": "The official Stripe toolkit lets AI agents create payment links, manage subscriptions, issue virtual cards for agent spending (via Stripe Issuing), and implement usage-based billing. Integrates natively with LangChain, CrewAI, and Vercel AI SDK. Enables agents to be economic actors\u2014paying for services and charging users autonomously.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2567,7 +2567,7 @@
     {
       "id": "workflow-automation",
       "name": "Workflow Automation & Scheduling",
-      "emoji": "⚙️",
+      "emoji": "\u2699\ufe0f",
       "description": "Platforms for building automated workflows, scheduling agent tasks, managing job queues, and orchestrating multi-step processes.",
       "deals": [
         {
@@ -2589,8 +2589,8 @@
         {
           "name": "n8n",
           "url": "https://n8n.io",
-          "deal": "Community Edition is free and open-source with self-hosting (unlimited executions, unlimited workflows). Cloud plans start at ~€20/mo (Starter). Business plan for self-hosted is execution-based.",
-          "limits": "Self-hosted Community Edition: free, unlimited executions, 50 users max. Cloud Starter: €20/mo with limited executions. Cloud Pro: €50/mo. All plans include unlimited users and workflows.",
+          "deal": "Community Edition is free and open-source with self-hosting (unlimited executions, unlimited workflows). Cloud plans start at ~\u20ac20/mo (Starter). Business plan for self-hosted is execution-based.",
+          "limits": "Self-hosted Community Edition: free, unlimited executions, 50 users max. Cloud Starter: \u20ac20/mo with limited executions. Cloud Pro: \u20ac50/mo. All plans include unlimited users and workflows.",
           "type": "open-source",
           "agent_notes": "n8n's visual workflow builder with 400+ integrations is ideal for orchestrating multi-step agent workflows without writing glue code. AI Agent node supports tool-calling LLMs directly in workflows. Self-hostable so agent data stays on-premises. HTTP Request node lets agents call any API; Code node runs arbitrary JavaScript/Python.",
           "coupon": {
@@ -2605,7 +2605,7 @@
         {
           "name": "Quirrel",
           "url": "https://quirrel.dev",
-          "deal": "Open-source and self-hostable — completely free. Acquired by Netlify in 2022; the open-source project remains available on GitHub. Supports delayed, recurring, CRON, and fanout jobs.",
+          "deal": "Open-source and self-hostable \u2014 completely free. Acquired by Netlify in 2022; the open-source project remains available on GitHub. Supports delayed, recurring, CRON, and fanout jobs.",
           "limits": "No limits when self-hosted; requires Redis for persistence",
           "type": "open-source",
           "agent_notes": "Lightweight open-source job queue for serverless/JAMStack apps. First-class Next.js and Blitz.js support with end-to-end encryption. Good for teams wanting to self-host their task queue with minimal overhead.",
@@ -2624,7 +2624,7 @@
           "deal": "Temporal is open-source (MIT license) for self-hosting at no cost. Temporal Cloud starts at $100/mo (Essentials). Startup program offers $6,000 in free Temporal Cloud credits for companies under $30M in funding.",
           "limits": "Self-hosted: free, unlimited. Cloud Essentials: $100/mo or 5% of usage (whichever greater), includes 1M Actions and 1 GB Active Storage. Startup Program: $6K in free credits.",
           "type": "open-source",
-          "agent_notes": "Temporal provides durable execution for long-running agent workflows—if an agent crashes mid-task, the workflow resumes exactly where it left off. Critical for multi-step agent tasks that may take hours or days. Activity retries, timeouts, and saga patterns make agents resilient. Widely used in production agentic systems.",
+          "agent_notes": "Temporal provides durable execution for long-running agent workflows\u2014if an agent crashes mid-task, the workflow resumes exactly where it left off. Critical for multi-step agent tasks that may take hours or days. Activity retries, timeouts, and saga patterns make agents resilient. Widely used in production agentic systems.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2637,7 +2637,7 @@
         {
           "name": "Trigger.dev",
           "url": "https://trigger.dev",
-          "deal": "Free plan with $5/month in free usage credits. Includes 20 concurrent tasks in production, unlimited tasks total, 5 team members, and 1-day log retention. Fully managed—no infrastructure to manage.",
+          "deal": "Free plan with $5/month in free usage credits. Includes 20 concurrent tasks in production, unlimited tasks total, 5 team members, and 1-day log retention. Fully managed\u2014no infrastructure to manage.",
           "limits": "Free: $5 usage/mo, 20 concurrency (prod), 10 concurrency (staging), 5 team members, 1-day logs. Hobby: $10/mo + $10 usage. Pro: $50/mo + $50 usage. Per-run: $0.000025 invocation + compute time.",
           "type": "free-tier",
           "agent_notes": "Trigger.dev is purpose-built for running background jobs and long-running agent tasks without timeouts. Unlike serverless functions capped at seconds, Trigger.dev tasks can run for hours. Native SDK for TypeScript agents, built-in retries, real-time logs, and replay functionality. Ideal for agents doing long web scrapes, file processing, or multi-step reasoning.",
@@ -2656,7 +2656,7 @@
           "deal": "Free tier: 1,000 messages/day, 10 active schedules, 10 queues, 3-day DLQ retention, 3-day logs, max 7-day delay, 1 MB max message size. Pay-as-you-go: $1/100K messages.",
           "limits": "1,000 messages/day; 10 schedules; 10 queues; 3-day log retention; 7-day max delay; 1 MB message size",
           "type": "free-tier",
-          "agent_notes": "HTTP-based message queue for serverless — agents push HTTP callbacks to QStash, which handles delivery, retries, and scheduling. Perfect for delayed agent task execution, cron jobs, and fan-out workflows without managing queues infrastructure.",
+          "agent_notes": "HTTP-based message queue for serverless \u2014 agents push HTTP callbacks to QStash, which handles delivery, retries, and scheduling. Perfect for delayed agent task execution, cron jobs, and fan-out workflows without managing queues infrastructure.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2669,7 +2669,7 @@
         {
           "name": "Upstash QStash Scheduler (Cron)",
           "url": "https://upstash.com/qstash",
-          "deal": "Included in QStash free tier: 10 active schedules, CRON expression support, HTTP delivery with retries. Part of the same QStash product — no separate pricing.",
+          "deal": "Included in QStash free tier: 10 active schedules, CRON expression support, HTTP delivery with retries. Part of the same QStash product \u2014 no separate pricing.",
           "limits": "10 active schedules on free tier; full cron expression support",
           "type": "free-tier",
           "agent_notes": "Serverless cron job scheduler via HTTP. Agents can schedule recurring tasks (hourly summaries, daily reports, periodic data syncs) without managing infrastructure. Combines message queuing + scheduling in one product.",
@@ -2704,7 +2704,7 @@
           "deal": "Free Developer plan: 500 requests/month included, all features, 1 team member, 30-day log retention. Company plan at $39/month for 3 team members. Additional requests at $20/100K.",
           "limits": "500 requests/month; 1 team member; 30-day log retention",
           "type": "free-tier",
-          "agent_notes": "Simple serverless message queue for API-based workflows. Agents wrap HTTP requests to delay, retry, or schedule API calls. Minimal setup — ideal for adding queue behavior to existing REST endpoints without new infrastructure.",
+          "agent_notes": "Simple serverless message queue for API-based workflows. Agents wrap HTTP requests to delay, retry, or schedule API calls. Minimal setup \u2014 ideal for adding queue behavior to existing REST endpoints without new infrastructure.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2751,13 +2751,13 @@
     {
       "id": "hosting-compute",
       "name": "Hosting, Compute & Serverless",
-      "emoji": "🚀",
+      "emoji": "\ud83d\ude80",
       "description": "Platforms for deploying agents, serverless functions, edge compute, and GPU instances. From hobbyist tiers to production-scale infrastructure.",
       "deals": [
         {
           "name": "BentoML / BentoCloud",
           "url": "https://www.bentoml.com",
-          "deal": "Open-source BentoML framework is fully free. BentoCloud (managed hosting) offers a free trial with full platform access—no upfront commitment. Pay only for compute used.",
+          "deal": "Open-source BentoML framework is fully free. BentoCloud (managed hosting) offers a free trial with full platform access\u2014no upfront commitment. Pay only for compute used.",
           "limits": "Free trial: full access to Bento Inference Platform, deploy open-source LLMs or custom models. Beyond trial: pay-as-you-go compute. Priority H100/H200 access, unlimited seats/deployments on paid tiers.",
           "type": "free-tier",
           "agent_notes": "BentoML lets agents deploy custom models as standardized APIs with auto-scaling and monitoring. The open-source framework is particularly valuable for agent pipelines needing custom model serving, batching, and adaptive concurrency. BentoCloud adds production infra on top.",
@@ -2776,7 +2776,7 @@
           "deal": "Free plan: 100,000 requests/day with no charge for duration. Workers Paid: $5/mo for 10M requests/mo plus $0.30/additional million. No data transfer (egress) charges ever.",
           "limits": "Free: 100K requests/day, 10ms CPU per invocation, 128MB memory, 100 workers, 5 cron triggers. Paid ($5/mo): 10M requests/mo, 5min CPU/invocation, 500 workers, 250 cron triggers. D1 database and KV storage included.",
           "type": "free-tier",
-          "agent_notes": "Cloudflare Workers run at the edge in 300+ locations globally with sub-millisecond cold starts—ideal for agent API endpoints needing ultra-low latency. Workers AI provides GPU inference at the edge. Durable Objects enable stateful agent coordination. No egress fees means cost-efficient agent data retrieval at scale.",
+          "agent_notes": "Cloudflare Workers run at the edge in 300+ locations globally with sub-millisecond cold starts\u2014ideal for agent API endpoints needing ultra-low latency. Workers AI provides GPU inference at the edge. Durable Objects enable stateful agent coordination. No egress fees means cost-efficient agent data retrieval at scale.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2808,7 +2808,7 @@
           "deal": "Pay-as-you-go with no monthly platform fee. 7-day free trial (2 VM hours included) for new accounts. Shared 256MB VMs cost ~$1.94/mo if running continuously. No free tier after trial.",
           "limits": "Trial: 2 VM hours, 10 machines, 20GB storage, 7 days max. After trial: pay-as-you-go. Shared 256MB VM: ~$0.0027/hr. Storage: $0.15/GB/mo. Outbound bandwidth: $0.02/GB (NA/EU). No permanent free tier.",
           "type": "free-tier",
-          "agent_notes": "Fly.io deploys Docker containers close to users in 35+ regions—ideal for latency-sensitive agent APIs. Machines API enables programmatic VM lifecycle management, letting orchestrators spin up/down agent VMs on-demand. Fly Machines (fast-start VMs) can cold-start in ~300ms, suitable for agent scaling. Built-in WireGuard private networking for secure inter-agent communication.",
+          "agent_notes": "Fly.io deploys Docker containers close to users in 35+ regions\u2014ideal for latency-sensitive agent APIs. Machines API enables programmatic VM lifecycle management, letting orchestrators spin up/down agent VMs on-demand. Fly Machines (fast-start VMs) can cold-start in ~300ms, suitable for agent scaling. Built-in WireGuard private networking for secure inter-agent communication.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2824,7 +2824,7 @@
           "deal": "Free tier: $1/month in ongoing usage credits (permanent, not trial). 30-day trial starts with $5 in credits. Hobby plan: $5/mo. Usage-based pricing with per-second billing.",
           "limits": "Free: $1/mo usage credit, 1 vCPU/0.5GB RAM per service, 0.5GB storage. Hobby ($5/mo): $5 usage credit, up to 8GB RAM, 8 vCPU, 5GB storage. Pro ($20/mo): $20 credit, 32GB RAM, 32 vCPU, 250GB storage, team seats.",
           "type": "free-tier",
-          "agent_notes": "Railway provides Heroku-like simplicity with modern DX for deploying agent backends—deploy from GitHub with zero DevOps. Built-in databases (Postgres, Redis, MongoDB) eliminate separate provisioning for agent memory/state. Per-second billing means agents that sleep most of the time stay cheap. Docker support lets any agent architecture deploy without modification.",
+          "agent_notes": "Railway provides Heroku-like simplicity with modern DX for deploying agent backends\u2014deploy from GitHub with zero DevOps. Built-in databases (Postgres, Redis, MongoDB) eliminate separate provisioning for agent memory/state. Per-second billing means agents that sleep most of the time stay cheap. Docker support lets any agent architecture deploy without modification.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2856,7 +2856,7 @@
           "deal": "Free tier with 100K runs/day, unlimited public vals, 5 private vals, 15-minute cron intervals, 1-minute wall clock time per run, MCP integration, and 3-day log retention. Pro: $8.33/mo.",
           "limits": "Free: 100K runs/day, 5 private vals, 15-min cron intervals, 1-min max runtime, 3-day logs, email yourself. Pro ($8.33/mo): 1M runs/day, unlimited private vals, 1-min cron intervals, 10-min runtime, 10-day logs, 10 custom domains.",
           "type": "free-tier",
-          "agent_notes": "Val Town is the fastest way to deploy agent functions—a save is a deploy in ~100ms. Built-in MCP integration means vals can be exposed directly as MCP tools that agents call. Email trigger and HTTP endpoints let agents react to events. The collaborative 'vals are public by default' model enables a growing library of agent utility functions.",
+          "agent_notes": "Val Town is the fastest way to deploy agent functions\u2014a save is a deploy in ~100ms. Built-in MCP integration means vals can be exposed directly as MCP tools that agents call. Email trigger and HTTP endpoints let agents react to events. The collaborative 'vals are public by default' model enables a growing library of agent utility functions.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -2935,7 +2935,7 @@
     {
       "id": "cloud-credits",
       "name": "Cloud Provider Credits & Startup Programs",
-      "emoji": "☁️",
+      "emoji": "\u2601\ufe0f",
       "description": "Startup credit programs and promotional offers from major cloud providers. Get free compute, storage, and AI services to build and scale agents.",
       "deals": [
         {
@@ -2974,7 +2974,7 @@
           "name": "Microsoft for Startups (Azure)",
           "url": "https://www.microsoft.com/en-us/startups",
           "deal": "Self-service: $1,000 immediately (no application), then up to $5,000 total after business verification. Investor-backed path: up to $150,000 for pre-seed to Series A startups with referral from Microsoft investor network.",
-          "limits": "Self-service: $1K (90 days) + $4K after verification (180 days). Must be new Azure user with MSA. Investor-backed: up to $150K, requires referral code from VC/accelerator in Microsoft network. Credits expire—no extensions.",
+          "limits": "Self-service: $1K (90 days) + $4K after verification (180 days). Must be new Azure user with MSA. Investor-backed: up to $150K, requires referral code from VC/accelerator in Microsoft network. Credits expire\u2014no extensions.",
           "type": "startup-credits",
           "agent_notes": "Azure credits cover Azure OpenAI Service (GPT-4o, o1 series for agents), Azure AI Foundry (agent development platform), Azure Container Apps (agent microservices), Cosmos DB (agent state at scale), and Azure Cognitive Search (agent RAG pipelines). Microsoft Copilot Studio credits may also be included for enterprise agent scenarios.",
           "coupon": {
@@ -3005,14 +3005,14 @@
         {
           "name": "Hetzner Cloud",
           "url": "https://www.hetzner.com/cloud",
-          "deal": "€20 free credits for new accounts. European cloud with GPU instances starting at €0.50/hour.",
-          "limits": "€20 free credits. Must be used within first year.",
+          "deal": "\u20ac20 free credits for new accounts. European cloud with GPU instances starting at \u20ac0.50/hour.",
+          "limits": "\u20ac20 free credits. Must be used within first year.",
           "type": "free-tier",
           "agent_notes": "Best price-performance ratio in European cloud. Affordable GPU instances for self-hosting LLMs and running agent workloads.",
           "coupon": {
             "code": null,
             "type": "free-tier",
-            "discount": "€20 free credits for new accounts",
+            "discount": "\u20ac20 free credits for new accounts",
             "url": "https://www.hetzner.com/cloud",
             "eligibility": "New accounts",
             "expiry": null
@@ -3023,7 +3023,7 @@
     {
       "id": "databases",
       "name": "Databases & Backend Services",
-      "emoji": "🏗️",
+      "emoji": "\ud83c\udfd7\ufe0f",
       "description": "Modern databases with AI-friendly features, built-in vector search, and generous free tiers that serve as the data backbone for agent applications.",
       "deals": [
         {
@@ -3032,7 +3032,7 @@
           "deal": "Free plan with 100 projects, 0.5 GB storage/project, 100 CU-hours/month, and 60K MAUs for Auth. Startup program: up to $100,000 in credits for venture-funded startups.",
           "limits": "Free: 100 projects, 100 CU-hours/month per project, 0.5 GB storage, 2 CU compute (8 GB RAM), 10 branches/project, 60K Neon Auth MAUs, 6-hour time travel, unlimited team members.",
           "type": "free-tier",
-          "agent_notes": "Neon's branching feature allows instant database clones for agent testing environments — each test run can branch the DB, run the agent, and discard changes. Serverless auto-scaling means agent workloads with bursty query patterns don't over-provision compute. Supports pgvector for vector search.",
+          "agent_notes": "Neon's branching feature allows instant database clones for agent testing environments \u2014 each test run can branch the DB, run the agent, and discard changes. Serverless auto-scaling means agent workloads with bursty query patterns don't over-provision compute. Supports pgvector for vector search.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -3096,7 +3096,7 @@
           "deal": "$100 credit for 14-day trial on Standard plan. Includes built-in full-text search, vector search, and AI query features powered by PostgreSQL.",
           "limits": "$100 credit trial (14 days) for Standard plan features. No permanent free tier; paid plans start after trial. Vector search, full-text search, and aggregate functions included.",
           "type": "free-tier",
-          "agent_notes": "Xata is a serverless Postgres platform with first-class full-text search and vector search built in — no separate search service needed. TypeScript-first SDK with auto-generated types makes it ideal for TypeScript-based agent frameworks. File attachments with metadata enable multi-modal agent knowledge stores.",
+          "agent_notes": "Xata is a serverless Postgres platform with first-class full-text search and vector search built in \u2014 no separate search service needed. TypeScript-first SDK with auto-generated types makes it ideal for TypeScript-based agent frameworks. File attachments with metadata enable multi-modal agent knowledge stores.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -3144,7 +3144,7 @@
           "deal": "Free tier with 30 MB database. Includes Redis Stack with vector search, JSON, and time series modules.",
           "limits": "30 MB storage. 30 connections.",
           "type": "free-tier",
-          "agent_notes": "Redis Stack includes vector search module — agents get ultra-fast caching plus semantic search in one service. Sub-millisecond latency.",
+          "agent_notes": "Redis Stack includes vector search module \u2014 agents get ultra-fast caching plus semantic search in one service. Sub-millisecond latency.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -3159,7 +3159,7 @@
     {
       "id": "email-comms",
       "name": "Email & Communication APIs",
-      "emoji": "📬",
+      "emoji": "\ud83d\udcec",
       "description": "APIs for sending emails, SMS, push notifications, and in-app messages. Let agents communicate with users and external services.",
       "deals": [
         {
@@ -3200,7 +3200,7 @@
           "deal": "Free tier: 10,000 notifications/month. Usage-based pricing scales from there. Supports email, push, SMS, in-app, and chat from a single API.",
           "limits": "10,000 notifications/month free; Pro plan at $0.005/notification",
           "type": "free-tier",
-          "agent_notes": "Unified notification API with smart routing logic—can auto-fallback across channels if one fails. Good for agents with complex notification routing requirements. Has MCP server + CLI for AI tooling integration.",
+          "agent_notes": "Unified notification API with smart routing logic\u2014can auto-fallback across channels if one fails. Good for agents with complex notification routing requirements. Has MCP server + CLI for AI tooling integration.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -3216,7 +3216,7 @@
           "deal": "Free Developer tier: 10,000 messages/month, 500 guide active users/month, 500 AI agent credits/month (then $0.01/credit). Unlimited notification workflows, channels, team members.",
           "limits": "10,000 messages/month; 500 guide active users; 500 AI agent credits; Knock branding on free tier",
           "type": "free-tier",
-          "agent_notes": "The only notification platform with native AI agent credits — purpose-built for agentic workflows. Supports batch/delay notifications, multi-tenancy, and cross-channel delivery. Ideal for orchestrating agent notifications at scale.",
+          "agent_notes": "The only notification platform with native AI agent credits \u2014 purpose-built for agentic workflows. Supports batch/delay notifications, multi-tenancy, and cross-channel delivery. Ideal for orchestrating agent notifications at scale.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -3408,7 +3408,7 @@
           "deal": "Free open-source push notification service. Send notifications to phones via simple HTTP PUT/POST.",
           "limits": "Unlimited on self-hosted. Hosted service has rate limits.",
           "type": "open-source",
-          "agent_notes": "Dead simple notification sending — agents just POST to a URL. No SDKs needed. Perfect for agent alerting and status updates.",
+          "agent_notes": "Dead simple notification sending \u2014 agents just POST to a URL. No SDKs needed. Perfect for agent alerting and status updates.",
           "coupon": {
             "code": null,
             "type": "open-source",
@@ -3423,13 +3423,13 @@
     {
       "id": "storage-caching",
       "name": "Storage, Caching & Queues",
-      "emoji": "📁",
+      "emoji": "\ud83d\udcc1",
       "description": "Object storage, caching layers, and message queues for agent data persistence, fast retrieval, and async task processing.",
       "deals": [
         {
           "name": "Cloudflare R2",
           "url": "https://developers.cloudflare.com/r2/",
-          "deal": "Permanent free tier: 10 GB storage/month, 1 million Class A operations/month (writes/lists), 10 million Class B operations/month (reads). Zero egress fees — free data transfer to internet.",
+          "deal": "Permanent free tier: 10 GB storage/month, 1 million Class A operations/month (writes/lists), 10 million Class B operations/month (reads). Zero egress fees \u2014 free data transfer to internet.",
           "limits": "10 GB storage; 1M write operations/month; 10M read operations/month; no egress fees ever",
           "type": "free-tier",
           "agent_notes": "Best free object storage for AI agents due to zero egress costs. Ideal for storing agent outputs, generated files, audio/video, and large datasets. S3-compatible API means drop-in replacement for existing S3 code.",
@@ -3448,7 +3448,7 @@
           "deal": "On-demand free tier: first 5 million operations free each month. After that: $1.00/million operations. No provisioning required, scales instantly.",
           "limits": "5M operations/month free; $1/million operations after; $0.50/GB transferred",
           "type": "free-tier",
-          "agent_notes": "Serverless cache with no cold starts or VPC complexity. Better fit than Redis for purely serverless agent stacks. No infrastructure to manage — ideal when agents need low-latency key-value lookups without managing Redis clusters.",
+          "agent_notes": "Serverless cache with no cold starts or VPC complexity. Better fit than Redis for purely serverless agent stacks. No infrastructure to manage \u2014 ideal when agents need low-latency key-value lookups without managing Redis clusters.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -3464,7 +3464,7 @@
           "deal": "Free tier (included in Supabase free plan): 1 GB file storage, 5 GB egress, 5 GB cached egress, 50 MB max file upload size, basic CDN.",
           "limits": "1 GB storage; 5 GB egress; 50 MB max single file; basic CDN only",
           "type": "free-tier",
-          "agent_notes": "Integrated storage within the Supabase ecosystem (Postgres + Auth + Storage + Realtime). Best for agents already using Supabase as their backend — avoids managing a separate storage vendor. S3-compatible API.",
+          "agent_notes": "Integrated storage within the Supabase ecosystem (Postgres + Auth + Storage + Realtime). Best for agents already using Supabase as their backend \u2014 avoids managing a separate storage vendor. S3-compatible API.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -3496,7 +3496,7 @@
           "deal": "Free tier: 256 MB data, 500K commands/month, 10 GB bandwidth/month, 10K connections, 1 database. No credit card required.",
           "limits": "256 MB data; 500K monthly commands; 10 GB bandwidth; 1 database; 1 concurrent connection",
           "type": "free-tier",
-          "agent_notes": "Serverless Redis — perfect for agent rate limiting, session caching, pub/sub between agents, and storing intermediate state. Pay-per-request pricing means zero cost at idle. Works natively with Vercel Edge and Cloudflare Workers.",
+          "agent_notes": "Serverless Redis \u2014 perfect for agent rate limiting, session caching, pub/sub between agents, and storing intermediate state. Pay-per-request pricing means zero cost at idle. Works natively with Vercel Edge and Cloudflare Workers.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -3527,7 +3527,7 @@
     {
       "id": "media-generation",
       "name": "AI Media Generation",
-      "emoji": "🎨",
+      "emoji": "\ud83c\udfa8",
       "description": "AI-powered image generation, video creation, voice synthesis, and audio processing APIs for agents that produce rich media content.",
       "deals": [
         {
@@ -3568,7 +3568,7 @@
           "deal": "New accounts: $200 in free credits, no credit card required, no expiration. Covers Speech-to-Text, Text-to-Speech, Voice Agent API, and Audio Intelligence. Startup Program: up to $100,000 in credits for 12 months for early-stage startups.",
           "limits": "$200 free credits (no expiry); up to 100 concurrent REST STT calls; 45 concurrent TTS calls; startup program requires <$10M raised",
           "type": "startup-credits",
-          "agent_notes": "Best value speech-to-text API with the most generous free credits. $200 covers ~50+ hours of voice agent usage. Startup Program offers up to $100k credits for 12 months — exceptional for voice-first AI agent products.",
+          "agent_notes": "Best value speech-to-text API with the most generous free credits. $200 covers ~50+ hours of voice agent usage. Startup Program offers up to $100k credits for 12 months \u2014 exceptional for voice-first AI agent products.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -3584,7 +3584,7 @@
           "deal": "Free tier: 10,000 credits/month (~10 min standard TTS or ~20 min Flash TTS), includes Text-to-Speech, Speech-to-Text, Sound Effects, Voice Design, and Music. Startup Grants: 12 months free + 33M characters for eligible early-stage startups (<25 employees).",
           "limits": "10K credits/month free (~10 min TTS); Startup Grant: 33M characters over 12 months (~680 hours of Conversational AI)",
           "type": "startup-credits",
-          "agent_notes": "Leading voice AI platform for agent-generated speech. Startup grant provides 12 months free — best offer in AI voice space. Agents can use for read-aloud responses, voice notifications, audio summaries, and full Conversational AI pipelines.",
+          "agent_notes": "Leading voice AI platform for agent-generated speech. Startup grant provides 12 months free \u2014 best offer in AI voice space. Agents can use for read-aloud responses, voice notifications, audio summaries, and full Conversational AI pipelines.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -3695,7 +3695,7 @@
     {
       "id": "logging-errors",
       "name": "Logging & Error Tracking",
-      "emoji": "🪵",
+      "emoji": "\ud83e\udeb5",
       "description": "General-purpose logging, error tracking, and incident management tools that help debug agent failures and monitor system health.",
       "deals": [
         {
@@ -3720,11 +3720,11 @@
           "deal": "Completely free plan: unlimited users, 7-day retention, up to 1 billion events/month, unlimited environments and alerts. Includes distributed tracing, log management, error tracking, metrics, and integrations.",
           "limits": "1B events/month; 7-day data retention; unlimited users/environments/alerts",
           "type": "free-tier",
-          "agent_notes": "Serverless and edge-native observability — built for Cloudflare Workers, AWS Lambda, and Vercel. Excellent for monitoring distributed AI agent workflows. Moved from AWS to Cloudflare in 2024, reducing cloud costs 80%.",
+          "agent_notes": "Serverless and edge-native observability \u2014 built for Cloudflare Workers, AWS Lambda, and Vercel. Excellent for monitoring distributed AI agent workflows. Moved from AWS to Cloudflare in 2024, reducing cloud costs 80%.",
           "coupon": {
             "code": null,
             "type": "free-tier",
-            "discount": "Entirely free — no paid tier currently",
+            "discount": "Entirely free \u2014 no paid tier currently",
             "url": "https://baselime.io",
             "eligibility": "Anyone",
             "expiry": null
@@ -3768,7 +3768,7 @@
           "deal": "Free forever: 100,000 LLM events/month, no credit card required, 1-year data retention. Usage-based after free tier at $0.00006/event. 25% discount for non-profits.",
           "limits": "Free: 100k LLM events/month, 1-year retention, 1 project, unlimited team members. Usage-based after: $0.00006/event. Pay-as-you-go plan unlocks 6 projects.",
           "type": "free-tier",
-          "agent_notes": "Adds LLM analytics to an existing full product analytics stack — track agent usage alongside user behavior, funnel analysis, session replay, and feature flags in one tool. Useful for product-focused AI companies that need to correlate agent performance with user outcomes. Not agent-framework-aware but great for product analytics of agent-powered features.",
+          "agent_notes": "Adds LLM analytics to an existing full product analytics stack \u2014 track agent usage alongside user behavior, funnel analysis, session replay, and feature flags in one tool. Useful for product-focused AI companies that need to correlate agent performance with user outcomes. Not agent-framework-aware but great for product analytics of agent-powered features.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -3799,16 +3799,16 @@
     {
       "id": "vertical-agents",
       "name": "Vertical Agent Platforms",
-      "emoji": "🏢",
-      "description": "Purpose-built agent platforms for specific industries — sales, customer support, recruiting, data enrichment, and more.",
+      "emoji": "\ud83c\udfe2",
+      "description": "Purpose-built agent platforms for specific industries \u2014 sales, customer support, recruiting, data enrichment, and more.",
       "deals": [
         {
           "name": "Artisan (Ava AI SDR)",
           "url": "https://www.artisan.co",
-          "deal": "Demo/trial available. Pricing custom — fully autonomous AI SDR agent for outbound sales.",
+          "deal": "Demo/trial available. Pricing custom \u2014 fully autonomous AI SDR agent for outbound sales.",
           "limits": "Custom enterprise pricing. Fully autonomous AI SDR: autonomous prospecting, research, email writing, sending, and follow-up. 300M+ B2B contact database bundled. Email deliverability tools. LinkedIn messaging (note: LinkedIn banned January 2026). Contact sales for pricing.",
           "type": "startup-credits",
-          "agent_notes": "Vertical AI agent purpose-built for outbound sales — Ava handles the entire SDR workflow autonomously. Representative of the 'vertical agent' trend where specialized agents replace human roles in specific workflows. Bundles data, execution, and deliverability in one agent product.",
+          "agent_notes": "Vertical AI agent purpose-built for outbound sales \u2014 Ava handles the entire SDR workflow autonomously. Representative of the 'vertical agent' trend where specialized agents replace human roles in specific workflows. Bundles data, execution, and deliverability in one agent product.",
           "coupon": {
             "code": null,
             "type": "free-tier",
@@ -3839,20 +3839,20 @@
     {
       "id": "document-gen",
       "name": "Document & PDF Generation",
-      "emoji": "📑",
+      "emoji": "\ud83d\udcd1",
       "description": "Libraries and APIs for agents to programmatically generate PDFs, spreadsheets, and formatted documents.",
       "deals": [
         {
           "name": "@react-pdf/renderer",
           "url": "https://react-pdf.org",
-          "deal": "Free and open-source (MIT license). No pricing — install via npm and generate PDFs entirely client-side or server-side in Node.js with React components.",
-          "limits": "No limits — fully open source; runs in Node.js and browser",
+          "deal": "Free and open-source (MIT license). No pricing \u2014 install via npm and generate PDFs entirely client-side or server-side in Node.js with React components.",
+          "limits": "No limits \u2014 fully open source; runs in Node.js and browser",
           "type": "open-source",
-          "agent_notes": "The standard library for programmatic PDF generation in React/Node.js. Agents can generate invoices, reports, and documents using familiar React component syntax. No server costs, no API calls — pure client/server rendering.",
+          "agent_notes": "The standard library for programmatic PDF generation in React/Node.js. Agents can generate invoices, reports, and documents using familiar React component syntax. No server costs, no API calls \u2014 pure client/server rendering.",
           "coupon": {
             "code": null,
             "type": "free-tier",
-            "discount": "Free and open source — no cost",
+            "discount": "Free and open source \u2014 no cost",
             "url": "https://react-pdf.org",
             "eligibility": "Anyone",
             "expiry": null
@@ -3878,13 +3878,13 @@
           "name": "PDFKit",
           "url": "https://pdfkit.org",
           "deal": "Free and open-source (MIT license). A PDF document generation library for Node.js and browser. Used as the rendering engine inside @react-pdf/renderer.",
-          "limits": "No limits — fully open source",
+          "limits": "No limits \u2014 fully open source",
           "type": "open-source",
           "agent_notes": "Low-level PDF generation for Node.js with full control over layout, fonts, images, and vector graphics. Useful for agents generating programmatic reports without React overhead. Used by @react-pdf/renderer under the hood.",
           "coupon": {
             "code": null,
             "type": "free-tier",
-            "discount": "Free and open source — no cost",
+            "discount": "Free and open source \u2014 no cost",
             "url": "https://github.com/foliojs/pdfkit",
             "eligibility": "Anyone",
             "expiry": null
